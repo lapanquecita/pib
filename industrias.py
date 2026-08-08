@@ -51,17 +51,13 @@ def evolucion_anual(clave_industria):
     df.index = df.index.year
 
     # Calculmaos el cambio porcentual.
-    df["cambio"] = df["VALOR_CONSTANTE"].pct_change()
+    df["cambio"] = df["VALOR_CONSTANTE"].pct_change() * 100
 
     # El color de cada lollipop dependerá del cambio
     # porcentual de ese año. Azul será crecimiento y
     # naranja será reducción.
-    df["color_barra"] = df["cambio"].apply(
+    df["color"] = df["cambio"].apply(
         lambda x: "hsl(30, 100%, 55%)" if x < 0 else "hsl(186, 100%, 55%)"
-    )
-
-    df["color_circulo"] = df["cambio"].apply(
-        lambda x: "hsl(30, 100%, 20%)" if x < 0 else "hsl(186, 100%, 20%)"
     )
 
     # Solo mostraremos los 20 años más recientes.
@@ -75,16 +71,21 @@ def evolucion_anual(clave_industria):
     if valor_max >= 10000000:
         y_title = "Billones de pesos a precios constantes de 2018 (anualizados)"
         df["VALOR_CONSTANTE"] /= 1000000
-        df["texto"] = df.apply(lambda x: f"{x['VALOR_CONSTANTE']:,.2f}", axis=1)
+        df["texto"] = df["VALOR_CONSTANTE"].apply(lambda x: f"{x:,.02f}")
     # Billones de pesos.
     elif valor_max >= 1000000:
         y_title = "Billones de pesos a precios constantes de 2018 (anualizados)"
         df["VALOR_CONSTANTE"] /= 1000000
-        df["texto"] = df.apply(lambda x: f"{x['VALOR_CONSTANTE']:,.3f}", axis=1)
+        df["texto"] = df["VALOR_CONSTANTE"].apply(lambda x: f"{x:,.03f}")
     # Cientos y miles de millones.
     else:
         y_title = "Millones de pesos a precios constantes de 2018 (anualizados)"
-        df["texto"] = df.apply(lambda x: f"{x['VALOR_CONSTANTE'] / 1000:,.1f}k", axis=1)
+        df["texto"] = df["VALOR_CONSTANTE"].apply(lambda x: f"{x / 1000:,.1f}k")
+
+    # Agregamos el cambio porcentual a cada texto.
+    df["texto"] = df.apply(
+        lambda x: f"{x['texto']}<br>(+{x['cambio']:,.1f}%)".replace("+-", "-"), axis=1
+    )
 
     # Para el título de la gráfica hay un caso especial para el PIB.
     if clave_industria == "PIB":
@@ -100,8 +101,8 @@ def evolucion_anual(clave_industria):
         go.Bar(
             x=df.index,
             y=df["VALOR_CONSTANTE"],
-            marker_color=df["color_barra"],
-            width=0.06,
+            marker_color=df["color"],
+            width=0.1,
             marker_line_width=0,
         )
     )
@@ -110,23 +111,13 @@ def evolucion_anual(clave_industria):
         go.Scatter(
             x=df.index,
             y=df["VALOR_CONSTANTE"],
-            mode="markers",
-            marker_color=df["color_circulo"],
-            marker_line_color=df["color_barra"],
-            marker_line_width=4,
-            marker_size=75,
-        )
-    )
-
-    fig.add_trace(
-        go.Scatter(
-            x=df.index,
-            y=df["VALOR_CONSTANTE"] * 0.991,
             text=df["texto"],
-            mode="text",
-            textposition="middle center",
+            mode="markers+text",
+            marker_color=df["color"],
+            marker_line_width=4,
+            marker_size=60,
+            textposition="top center",
             textfont_family="Oswald",
-            textfont_size=30,
         )
     )
 
@@ -145,7 +136,7 @@ def evolucion_anual(clave_industria):
     )
 
     fig.update_yaxes(
-        range=[0, df["VALOR_CONSTANTE"].max() * 1.08],
+        range=[0, df["VALOR_CONSTANTE"].max() * 1.17],
         title=y_title,
         ticks="outside",
         separatethousands=True,
@@ -247,7 +238,7 @@ def participacion(clave_industria):
     pib = df[df["CLAVE_INDUSTRIA"] == "PIB"]["VALOR_CONSTANTE"]
     pib = pib.resample("YS").sum()
 
-    # Filtramos por la clave de la inudstria.
+    # Filtramos por la clave de la industria.
     df = df[df["CLAVE_INDUSTRIA"] == clave_industria]
 
     # Extraemos el nombre de la industria.
@@ -327,7 +318,7 @@ def participacion(clave_industria):
         font_family="Inter",
         font_color="#FFFFFF",
         font_size=24,
-        title_text=f"Participación de <b>{nombre_industria}</b> en el PIB de México  ({df.index.min()}-{df.index.max()})",
+        title_text=f"Participación de <b>{nombre_industria}</b> en el PIB de México ({df.index.min()}-{df.index.max()})",
         title_x=0.5,
         title_y=0.965,
         margin_t=80,

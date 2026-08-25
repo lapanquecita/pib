@@ -873,9 +873,7 @@ def evolucion_anual_entidad(clave_industria, entidad):
     # El color de cada lollipop dependerá del cambio
     # porcentual de ese año. Azul será crecimiento y
     # naranja será reducción.
-    df["color"] = df["cambio"].apply(
-        lambda x: "hsl(30, 100%, 55%)" if x < 0 else "hsl(186, 100%, 55%)"
-    )
+    df["color"] = df["cambio"].apply(lambda x: "#ff8c1a" if x < 0 else "#1ae8ff")
 
     # Solo mostraremos los 20 años más recientes.
     df = df.tail(20)
@@ -931,10 +929,10 @@ def evolucion_anual_entidad(clave_industria, entidad):
             text=df["texto"],
             mode="markers+text",
             marker_color=df["color"],
-            marker_line_width=4,
             marker_size=60,
             textposition="top center",
             textfont_family="Oswald",
+            textfont_size=22,
         )
     )
 
@@ -1017,7 +1015,7 @@ def evolucion_anual_entidad(clave_industria, entidad):
                 bordercolor="#EEEEEE",
                 borderwidth=2,
                 borderpad=10,
-                text="<span style='font-size:16px; color:hsl(186, 100%, 55%)'>⬤</span>  Incremento respecto al periodo anterior<br><span style='font-size:14px; color:hsl(30, 100%, 55%)'>⬤</span>  Reducción respecto al periodo anterior",
+                text="<span style='font-size:16px; color:#1ae8ff'>⬤</span>  Incremento respecto al periodo anterior<br><span style='font-size:14px; color:#ff8c1a'>⬤</span>  Reducción respecto al periodo anterior",
             ),
             dict(
                 x=1.01,

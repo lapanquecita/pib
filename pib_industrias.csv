@@ -131,7 +131,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,PIB,Producto interno bruto,6404669.69175,8824845.349
 2025-07-01,PIB,Producto interno bruto,6355712.54775,8805497.50375
 2025-10-01,PIB,Producto interno bruto,6533911.174,9095405.453
-2026-01-01,PIB,Producto interno bruto,6243494.01775,8863965.22075
+2026-01-01,PIB,Producto interno bruto,6240846.03425,8864652.934
+2026-04-01,PIB,Producto interno bruto,6536033.1105,9382595.0745
 1993-01-01,D.21-D.31,"Impuestos sobre los productos, netos",205090.72425,16499.19075
 1993-04-01,D.21-D.31,"Impuestos sobre los productos, netos",202845.507,16386.932
 1993-07-01,D.21-D.31,"Impuestos sobre los productos, netos",182282.9625,15687.19075
@@ -264,7 +265,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,D.21-D.31,"Impuestos sobre los productos, netos",371109.2365,572287.10975
 2025-07-01,D.21-D.31,"Impuestos sobre los productos, netos",349672.707,602407.53075
 2025-10-01,D.21-D.31,"Impuestos sobre los productos, netos",349239.25525,572112.511
-2026-01-01,D.21-D.31,"Impuestos sobre los productos, netos",355049.308,637873.56775
+2026-01-01,D.21-D.31,"Impuestos sobre los productos, netos",355580.11425,637873.5
+2026-04-01,D.21-D.31,"Impuestos sobre los productos, netos",379345.259,685357.25
 1993-01-01,VAB,Valor agregado bruto,3234672.76475,381302.1305
 1993-04-01,VAB,Valor agregado bruto,3269440.7485,394882.80375
 1993-07-01,VAB,Valor agregado bruto,3283436.7555,399865.298
@@ -397,7 +399,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,VAB,Valor agregado bruto,6033560.45525,8252558.23925
 2025-07-01,VAB,Valor agregado bruto,6006039.84075,8203089.973
 2025-10-01,VAB,Valor agregado bruto,6184671.91875,8523292.942
-2026-01-01,VAB,Valor agregado bruto,5888444.70975,8226091.653
+2026-01-01,VAB,Valor agregado bruto,5885265.92,8226779.434
+2026-04-01,VAB,Valor agregado bruto,6156687.8515,8697237.8245
 1993-01-01,1,Actividades primarias,117282.903,18660.11125
 1993-04-01,1,Actividades primarias,122986.297,19513.4495
 1993-07-01,1,Actividades primarias,123124.9585,19590.003
@@ -530,7 +533,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,1,Actividades primarias,214245.08475,347970.24125
 2025-07-01,1,Actividades primarias,194441.54175,300795.8635
 2025-10-01,1,Actividades primarias,248493.493,385638.63075
-2026-01-01,1,Actividades primarias,199418.8745,307579.33075
+2026-01-01,1,Actividades primarias,197123.4855,303379.74325
+2026-04-01,1,Actividades primarias,224562.2285,352333.3715
 1993-01-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",117282.903,18660.11125
 1993-04-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",122986.297,19513.4495
 1993-07-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",123124.9585,19590.003
@@ -663,7 +667,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",214245.08475,347970.24125
 2025-07-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",194441.54175,300795.8635
 2025-10-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",248493.493,385638.63075
-2026-01-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",199418.8745,307579.33075
+2026-01-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",197123.4855,303379.74325
+2026-04-01,11,"Agricultura, cría y explotación de animales, aprovechamiento forestal, pesca y caza",224562.2285,352333.3715
 1993-01-01,111,Agricultura,69773.89,11999.3355
 1993-04-01,111,Agricultura,71053.0085,12425.523
 1993-07-01,111,Agricultura,64353.4595,11485.333
@@ -796,7 +801,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,111,Agricultura,133827.99575,225379.49975
 2025-07-01,111,Agricultura,109493.2835,181189.143
 2025-10-01,111,Agricultura,160972.3775,265002.2345
-2026-01-01,111,Agricultura,121220.723,200937.29725
+2026-01-01,111,Agricultura,117964.0065,195489.64425
+2026-04-01,111,Agricultura,140570.40875,240378.26775
 1993-01-01,112,Cría y explotación de animales,40400.91275,5181.78325
 1993-04-01,112,Cría y explotación de animales,45027.73375,5622.076
 1993-07-01,112,Cría y explotación de animales,51793.26475,6650.31075
@@ -929,7 +935,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,112,Cría y explotación de animales,71318.69875,109352.74525
 2025-07-01,112,Cría y explotación de animales,75791.008,106604.60675
 2025-10-01,112,Cría y explotación de animales,76648.219,105347.6025
-2026-01-01,112,Cría y explotación de animales,68616.47525,92985.35525
+2026-01-01,112,Cría y explotación de animales,69596.919,94241.54425
+2026-04-01,112,Cría y explotación de animales,74774.8075,98647.5425
 1993-01-01,113,Aprovechamiento forestal,4948.32575,1121.5485
 1993-04-01,113,Aprovechamiento forestal,4702.73025,1078.09725
 1993-07-01,113,Aprovechamiento forestal,4684.23875,1060.48675
@@ -1062,7 +1069,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,113,Aprovechamiento forestal,5893.39325,8409.895
 2025-07-01,113,Aprovechamiento forestal,6053.15875,8617.1215
 2025-10-01,113,Aprovechamiento forestal,6642.9515,9494.6855
-2026-01-01,113,Aprovechamiento forestal,6038.91175,8769.02725
+2026-01-01,113,Aprovechamiento forestal,6039.49175,8769.823
+2026-04-01,113,Aprovechamiento forestal,5959.93625,8702.33125
 1993-01-01,114,"Pesca, caza y captura",1098.552,214.21425
 1993-04-01,114,"Pesca, caza y captura",1297.369,264.02425
 1993-07-01,114,"Pesca, caza y captura",1250.002,252.743
@@ -1195,7 +1203,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,114,"Pesca, caza y captura",1823.0335,2729.25125
 2025-07-01,114,"Pesca, caza y captura",1783.509,2545.932
 2025-10-01,114,"Pesca, caza y captura",2559.8125,3482.43125
-2026-01-01,114,"Pesca, caza y captura",2069.74,2889.411
+2026-01-01,114,"Pesca, caza y captura",2085.20025,2930.4275
+2026-04-01,114,"Pesca, caza y captura",1799.1165,2584.03025
 1993-01-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1061.2225,143.22975
 1993-04-01,115,Servicios relacionados con las actividades agropecuarias y forestales,905.4555,123.729
 1993-07-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1043.9935,141.1295
@@ -1328,7 +1337,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1381.9635,2098.85
 2025-07-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1320.5825,1839.06025
 2025-10-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1670.1325,2311.677
-2026-01-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1473.0245,1998.24
+2026-01-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1437.868,1948.30425
+2026-04-01,115,Servicios relacionados con las actividades agropecuarias y forestales,1457.9595,2021.19975
 1993-01-01,2,Actividades secundarias,1267092.3865,133350.82375
 1993-04-01,2,Actividades secundarias,1235530.423,133978.63675
 1993-07-01,2,Actividades secundarias,1283426.65,137997.5045
@@ -1461,7 +1471,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,2,Actividades secundarias,1972231.22,2729268.18875
 2025-07-01,2,Actividades secundarias,1953112.4335,2679626.4875
 2025-10-01,2,Actividades secundarias,1966761.47225,2712762.447
-2026-01-01,2,Actividades secundarias,1905443.3465,2675373.2515
+2026-01-01,2,Actividades secundarias,1908021.05425,2686474.918
+2026-04-01,2,Actividades secundarias,1994671.9165,2834436.2655
 1993-01-01,21,Minería,246777.261,23668.69575
 1993-04-01,21,Minería,251923.31825,24758.9885
 1993-07-01,21,Minería,253949.65875,23157.88875
@@ -1594,7 +1605,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,21,Minería,202698.9775,230627.3875
 2025-07-01,21,Minería,210310.01975,236551.44675
 2025-10-01,21,Minería,214961.90075,248987.28175
-2026-01-01,21,Minería,209927.592,280593.10875
+2026-01-01,21,Minería,210132.21875,287305.89225
+2026-04-01,21,Minería,212584.34725,297612.1945
 1993-01-01,211,Extracción de petróleo y gas,207614.10975,19886.49
 1993-04-01,211,Extracción de petróleo y gas,214338.188,21026.903
 1993-07-01,211,Extracción de petróleo y gas,214943.0365,19372.76975
@@ -1727,7 +1739,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,211,Extracción de petróleo y gas,135296.197,109819.50525
 2025-07-01,211,Extracción de petróleo y gas,139695.489,110713.32975
 2025-10-01,211,Extracción de petróleo y gas,141064.52425,105104.01525
-2026-01-01,211,Extracción de petróleo y gas,138422.0435,126026.43825
+2026-01-01,211,Extracción de petróleo y gas,138422.0435,130764.11825
+2026-04-01,211,Extracción de petróleo y gas,138662.232,141647.17225
 1993-01-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",35363.09175,3425.15725
 1993-04-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",33642.01725,3352.90025
 1993-07-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",34852.235,3367.65575
@@ -1860,7 +1873,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",56024.774,102629.53825
 2025-07-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",57357.3015,105209.22075
 2025-10-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",58741.758,120318.09475
-2026-01-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",57104.15025,132357.5725
+2026-01-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",57295.057,134310.18725
+2026-04-01,212,"Minería de minerales metálicos y no metálicos, excepto petróleo y gas",56664.934,129406.6945
 1993-01-01,213,Servicios relacionados con la minería,3800.0595,357.0485
 1993-04-01,213,Servicios relacionados con la minería,3943.113,379.18525
 1993-07-01,213,Servicios relacionados con la minería,4154.38725,417.46325
@@ -1993,7 +2007,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,213,Servicios relacionados con la minería,11378.0065,18178.344
 2025-07-01,213,Servicios relacionados con la minería,13257.22925,20628.89625
 2025-10-01,213,Servicios relacionados con la minería,15155.6185,23565.17175
-2026-01-01,213,Servicios relacionados con la minería,14401.39825,22209.098
+2026-01-01,213,Servicios relacionados con la minería,14415.11825,22231.58675
+2026-04-01,213,Servicios relacionados con la minería,17257.18125,26558.32775
 1993-01-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",35238.965,4700.45975
 1993-04-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",36631.84425,5022.4545
 1993-07-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",36960.4165,5420.459
@@ -2126,7 +2141,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",76453.7485,120252.6305
 2025-07-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",82781.541,131405.207
 2025-10-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",77778.62825,126406.344
-2026-01-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",69335.42975,110557.50225
+2026-01-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",69311.38175,110520.307
+2026-04-01,22,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",76343.21425,116079.28525
 1993-01-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",35238.965,4700.45975
 1993-04-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",36631.84425,5022.4545
 1993-07-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",36960.4165,5420.459
@@ -2259,7 +2275,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",76453.7485,120252.6305
 2025-07-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",82781.541,131405.207
 2025-10-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",77778.62825,126406.344
-2026-01-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",69335.42975,110557.50225
+2026-01-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",69311.38175,110520.307
+2026-04-01,221,"Generación, transmisión, distribución y comercialización de energía eléctrica, suministro de agua y de gas natural por ductos al consumidor final",76343.21425,116079.28525
 1993-01-01,23,Construcción,255112.756,21334.219
 1993-04-01,23,Construcción,237036.63425,20126.30275
 1993-07-01,23,Construcción,263098.17725,23459.194
@@ -2392,7 +2409,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,23,Construcción,379775.91775,578665.45575
 2025-07-01,23,Construcción,364646.9055,555554.51975
 2025-10-01,23,Construcción,398390.919,608551.927
-2026-01-01,23,Construcción,357816.81675,557529.09475
+2026-01-01,23,Construcción,358008.6165,557830.5685
+2026-04-01,23,Construcción,397969.366,634002.24
 1993-01-01,236,Edificación,205422.71775,16971.77325
 1993-04-01,236,Edificación,187443.52075,15701.332
 1993-07-01,236,Edificación,204053.221,18085.5715
@@ -2525,7 +2543,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,236,Edificación,279791.6585,423010.04625
 2025-07-01,236,Edificación,267658.3175,405600.67
 2025-10-01,236,Edificación,294586.1195,448496.8425
-2026-01-01,236,Edificación,259846.95375,404438.882
+2026-01-01,236,Edificación,260019.7825,404710.3155
+2026-04-01,236,Edificación,292951.71275,464183.9365
 1993-01-01,237,Construcción de obras de ingeniería civil,25693.014,2228.4835
 1993-04-01,237,Construcción de obras de ingeniería civil,25149.94225,2216.75675
 1993-07-01,237,Construcción de obras de ingeniería civil,31390.8555,2814.72475
@@ -2658,7 +2677,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,237,Construcción de obras de ingeniería civil,51080.18275,79573.33025
 2025-07-01,237,Construcción de obras de ingeniería civil,52161.049,80165.3025
 2025-10-01,237,Construcción de obras de ingeniería civil,58234.9755,88851.64
-2026-01-01,237,Construcción de obras de ingeniería civil,53151.28775,81644.25825
+2026-01-01,237,Construcción de obras de ingeniería civil,53246.09525,81795.71825
+2026-04-01,237,Construcción de obras de ingeniería civil,55309.0905,88894.1235
 1993-01-01,238,Trabajos especializados para la construcción,23997.02425,2133.96225
 1993-04-01,238,Trabajos especializados para la construcción,24443.17125,2208.214
 1993-07-01,238,Trabajos especializados para la construcción,27654.10075,2558.89775
@@ -2791,7 +2811,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,238,Trabajos especializados para la construcción,48904.0765,76082.07925
 2025-07-01,238,Trabajos especializados para la construcción,44827.539,69788.54725
 2025-10-01,238,Trabajos especializados para la construcción,45569.824,71203.4445
-2026-01-01,238,Trabajos especializados para la construcción,44818.57525,71445.9545
+2026-01-01,238,Trabajos especializados para la construcción,44742.73875,71324.53475
+2026-04-01,238,Trabajos especializados para la construcción,49708.56275,80924.18
 1993-01-01,31-33,Industrias manufactureras,729963.4045,83647.44925
 1993-04-01,31-33,Industrias manufactureras,709938.62625,84070.891
 1993-07-01,31-33,Industrias manufactureras,729418.3975,85959.96275
@@ -2924,7 +2945,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,31-33,Industrias manufactureras,1313302.57625,1799722.715
 2025-07-01,31-33,Industrias manufactureras,1295373.96725,1756115.314
 2025-10-01,31-33,Industrias manufactureras,1275630.02425,1728816.89425
-2026-01-01,31-33,Industrias manufactureras,1268363.508,1726693.54575
+2026-01-01,31-33,Industrias manufactureras,1270568.83725,1730818.15025
+2026-04-01,31-33,Industrias manufactureras,1307774.989,1786742.54575
 1993-01-01,311,Industria alimentaria,134774.7605,15705.485
 1993-04-01,311,Industria alimentaria,129254.22675,15137.65
 1993-07-01,311,Industria alimentaria,124003.3905,14560.4715
@@ -3057,7 +3079,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,311,Industria alimentaria,249557.126,378679.7595
 2025-07-01,311,Industria alimentaria,247284.9435,363168.0575
 2025-10-01,311,Industria alimentaria,252612.98875,373000.6575
-2026-01-01,311,Industria alimentaria,254912.4245,376711.80475
+2026-01-01,311,Industria alimentaria,257083.0905,380627.37175
+2026-04-01,311,Industria alimentaria,251299.00675,374988.72575
 1993-01-01,3111,Elaboración de alimentos para animales,8464.9335,1065.61125
 1993-04-01,3111,Elaboración de alimentos para animales,8710.28325,1096.09025
 1993-07-01,3111,Elaboración de alimentos para animales,8580.1795,1068.56675
@@ -3190,7 +3213,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3111,Elaboración de alimentos para animales,14193.90425,19503.2355
 2025-07-01,3111,Elaboración de alimentos para animales,14321.59,19477.867
 2025-10-01,3111,Elaboración de alimentos para animales,14145.639,19009.5175
-2026-01-01,3111,Elaboración de alimentos para animales,14085.8215,18908.33875
+2026-01-01,3111,Elaboración de alimentos para animales,14085.467,18907.95425
+2026-04-01,3111,Elaboración de alimentos para animales,14527.173,19557.26525
 1993-01-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,11122.2965,1369.20925
 1993-04-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,11474.41675,1428.0785
 1993-07-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,11714.15425,1476.68575
@@ -3323,7 +3347,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,20473.29375,28759.79825
 2025-07-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,20671.648,28763.79
 2025-10-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,20844.66525,28693.80925
-2026-01-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,20575.41725,28073.8125
+2026-01-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,20586.8135,28090.56525
+2026-04-01,3112,Molienda de granos y de semillas y obtención de aceites y grasas,20352.74475,27998.436
 1993-01-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",16566.19675,2169.37325
 1993-04-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",12424.51875,1714.233
 1993-07-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",4663.7165,581.53975
@@ -3456,7 +3481,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",16009.14575,22564.8425
 2025-07-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",10565.44125,15092.197
 2025-10-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",13005.298,18311.57675
-2026-01-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",22973.45775,32368.7355
+2026-01-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",22951.493,32346.16375
+2026-04-01,3113,"Elaboración de azúcares, chocolates, dulces y similares",16829.947,23999.0885
 1993-01-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",5532.91825,939.98775
 1993-04-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",4181.10925,719.257
 1993-07-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",5197.915,903.43425
@@ -3589,7 +3615,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",12235.541,17054.37125
 2025-07-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",12543.727,17403.692
 2025-10-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",12073.26625,16671.5295
-2026-01-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",12237.7705,16720.24075
+2026-01-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",12237.32675,16719.74875
+2026-04-01,3114,"Conservación de frutas, verduras, guisos y otros alimentos preparados",11917.51925,16392.5565
 1993-01-01,3115,Elaboración de productos lácteos,7637.1645,1509.41625
 1993-04-01,3115,Elaboración de productos lácteos,8036.32725,1604.3405
 1993-07-01,3115,Elaboración de productos lácteos,8024.90475,1618.86125
@@ -3722,7 +3749,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3115,Elaboración de productos lácteos,16319.0135,21166.0725
 2025-07-01,3115,Elaboración de productos lácteos,16359.155,21366.70725
 2025-10-01,3115,Elaboración de productos lácteos,16191.268,21286.64175
-2026-01-01,3115,Elaboración de productos lácteos,16220.16975,21762.41375
+2026-01-01,3115,Elaboración de productos lácteos,16218.7105,21760.77625
+2026-04-01,3115,Elaboración de productos lácteos,16796.37375,22823.4715
 1993-01-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",30754.6245,4373.892
 1993-04-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",32112.52925,4510.05625
 1993-07-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",31980.56025,4593.686
@@ -3855,7 +3883,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",75584.29275,124545.26475
 2025-07-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",78688.1975,116269.435
 2025-10-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",79814.57525,119393.05225
-2026-01-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",74868.243,112126.2355
+2026-01-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",77202.81325,116267.779
+2026-04-01,3116,"Matanza, empacado y procesamiento de carne de ganado, aves y otros animales comestibles",76268.4005,114871.95075
 1993-01-01,3117,Preparación y envasado de pescados y mariscos,1216.069,120.159
 1993-04-01,3117,Preparación y envasado de pescados y mariscos,1162.65275,117.61325
 1993-07-01,3117,Preparación y envasado de pescados y mariscos,1465.2065,147.65125
@@ -3988,7 +4017,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3117,Preparación y envasado de pescados y mariscos,1487.5025,1937.01675
 2025-07-01,3117,Preparación y envasado de pescados y mariscos,1698.89375,2173.992
 2025-10-01,3117,Preparación y envasado de pescados y mariscos,1396.287,1778.95625
-2026-01-01,3117,Preparación y envasado de pescados y mariscos,1373.02925,1762.83925
+2026-01-01,3117,Preparación y envasado de pescados y mariscos,1372.83875,1762.6255
+2026-04-01,3117,Preparación y envasado de pescados y mariscos,1435.4015,1864.96475
 1993-01-01,3118,Elaboración de productos de panadería y tortillas,40674.24475,2594.72825
 1993-04-01,3118,Elaboración de productos de panadería y tortillas,39689.32675,2540.72225
 1993-07-01,3118,Elaboración de productos de panadería y tortillas,41031.59275,2641.52025
@@ -4121,7 +4151,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3118,Elaboración de productos de panadería y tortillas,66700.28775,107491.41825
 2025-07-01,3118,Elaboración de productos de panadería y tortillas,66246.254,107411.6485
 2025-10-01,3118,Elaboración de productos de panadería y tortillas,69275.1,113070.4485
-2026-01-01,3118,Elaboración de productos de panadería y tortillas,66873.66,110102.6105
+2026-01-01,3118,Elaboración de productos de panadería y tortillas,66863.3295,110086.0165
+2026-04-01,3118,Elaboración de productos de panadería y tortillas,66972.1615,111537.44225
 1993-01-01,3119,Otras industrias alimentarias,12806.31275,1563.108
 1993-04-01,3119,Otras industrias alimentarias,11463.06275,1407.259
 1993-07-01,3119,Otras industrias alimentarias,11345.161,1528.52625
@@ -4254,7 +4285,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3119,Otras industrias alimentarias,26554.14475,35657.73975
 2025-07-01,3119,Otras industrias alimentarias,26190.037,35208.72875
 2025-10-01,3119,Otras industrias alimentarias,25866.89,34785.12575
-2026-01-01,3119,Otras industrias alimentarias,25704.8555,34886.57825
+2026-01-01,3119,Otras industrias alimentarias,25564.29825,34685.7425
+2026-04-01,3119,Otras industrias alimentarias,26199.2855,35943.55025
 1993-01-01,312,Industria de las bebidas y del tabaco,27262.57175,3753.677
 1993-04-01,312,Industria de las bebidas y del tabaco,28384.01075,3984.60575
 1993-07-01,312,Industria de las bebidas y del tabaco,25670.6625,3696.605
@@ -4387,7 +4419,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,312,Industria de las bebidas y del tabaco,64277.04675,91011.5615
 2025-07-01,312,Industria de las bebidas y del tabaco,64304.022,91186.4125
 2025-10-01,312,Industria de las bebidas y del tabaco,63487.053,90291.13725
-2026-01-01,312,Industria de las bebidas y del tabaco,58448.83375,86641.0055
+2026-01-01,312,Industria de las bebidas y del tabaco,58463.3115,86665.15725
+2026-04-01,312,Industria de las bebidas y del tabaco,63546.1495,94370.32875
 1993-01-01,3121,Industria de las bebidas,20068.42975,2761.2535
 1993-04-01,3121,Industria de las bebidas,22468.01525,3173.3195
 1993-07-01,3121,Industria de las bebidas,21601.4415,3124.80575
@@ -4520,7 +4553,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3121,Industria de las bebidas,57758.13475,82801.87275
 2025-07-01,3121,Industria de las bebidas,56828.41725,81611.716
 2025-10-01,3121,Industria de las bebidas,55184.54025,79536.1695
-2026-01-01,3121,Industria de las bebidas,52841.9725,78945.0215
+2026-01-01,3121,Industria de las bebidas,52842.00225,78945.61775
+2026-04-01,3121,Industria de las bebidas,57096.7815,85449.918
 1993-01-01,3122,Industria del tabaco,7194.142,992.4235
 1993-04-01,3122,Industria del tabaco,5915.9955,811.28625
 1993-07-01,3122,Industria del tabaco,4069.221,571.79925
@@ -4653,7 +4687,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3122,Industria del tabaco,6518.912,8209.68875
 2025-07-01,3122,Industria del tabaco,7475.60475,9574.6965
 2025-10-01,3122,Industria del tabaco,8302.51275,10754.96775
-2026-01-01,3122,Industria del tabaco,5606.86125,7695.984
+2026-01-01,3122,Industria del tabaco,5621.30925,7719.5395
+2026-04-01,3122,Industria del tabaco,6449.368,8920.41075
 1993-01-01,313,Fabricación de insumos textiles y acabado de textiles,8686.47625,1674.1975
 1993-04-01,313,Fabricación de insumos textiles y acabado de textiles,9109.782,1763.16875
 1993-07-01,313,Fabricación de insumos textiles y acabado de textiles,8241.4215,1653.29875
@@ -4786,7 +4821,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,313,Fabricación de insumos textiles y acabado de textiles,6104.6355,7683.277
 2025-07-01,313,Fabricación de insumos textiles y acabado de textiles,6327.7245,7998.14575
 2025-10-01,313,Fabricación de insumos textiles y acabado de textiles,6160.98625,7748.57725
-2026-01-01,313,Fabricación de insumos textiles y acabado de textiles,5930.73275,7545.177
+2026-01-01,313,Fabricación de insumos textiles y acabado de textiles,5930.2285,7544.615
+2026-04-01,313,Fabricación de insumos textiles y acabado de textiles,5766.5655,7330.85925
 1993-01-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",2600.8065,375.06375
 1993-04-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",2444.234,321.15225
 1993-07-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",2399.1745,371.521
@@ -4919,7 +4955,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",1576.89725,2009.54475
 2025-07-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",1616.763,2053.939
 2025-10-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",1645.5925,2096.68725
-2026-01-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",1624.5295,2102.41225
+2026-01-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",1624.413,2102.283
+2026-04-01,3131,"Preparación e hilado de fibras textiles, y fabricación de hilos",1482.39075,1906.82475
 1993-01-01,3132,Fabricación de telas,5519.822,1155.7915
 1993-04-01,3132,Fabricación de telas,5984.86575,1257.56475
 1993-07-01,3132,Fabricación de telas,5204.53625,1115.62625
@@ -5052,7 +5089,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3132,Fabricación de telas,3299.716,3840.01325
 2025-07-01,3132,Fabricación de telas,3441.64425,4014.45125
 2025-10-01,3132,Fabricación de telas,3330.6065,3859.6795
-2026-01-01,3132,Fabricación de telas,3107.22675,3600.2025
+2026-01-01,3132,Fabricación de telas,3106.898,3599.83575
+2026-04-01,3132,Fabricación de telas,3043.42875,3542.12325
 1993-01-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,565.84775,143.34225
 1993-04-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,680.68225,184.45175
 1993-07-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,637.71075,166.1515
@@ -5185,7 +5223,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,1228.02225,1833.719
 2025-07-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,1269.31725,1929.7555
 2025-10-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,1184.78725,1792.2105
-2026-01-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,1198.9765,1842.56225
+2026-01-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,1198.9175,1842.49625
+2026-04-01,3133,Acabado de productos textiles y fabricación de telas recubiertas,1240.746,1881.91125
 1993-01-01,314,"Fabricación de productos textiles, excepto prendas de vestir",3098.3615,604.3935
 1993-04-01,314,"Fabricación de productos textiles, excepto prendas de vestir",3535.95825,693.15125
 1993-07-01,314,"Fabricación de productos textiles, excepto prendas de vestir",3919.71175,819.8575
@@ -5318,7 +5357,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,314,"Fabricación de productos textiles, excepto prendas de vestir",4230.38925,5406.004
 2025-07-01,314,"Fabricación de productos textiles, excepto prendas de vestir",4180.91525,5329.7295
 2025-10-01,314,"Fabricación de productos textiles, excepto prendas de vestir",3913.098,4983.34575
-2026-01-01,314,"Fabricación de productos textiles, excepto prendas de vestir",3502.602,4468.34725
+2026-01-01,314,"Fabricación de productos textiles, excepto prendas de vestir",3501.39075,4466.8615
+2026-04-01,314,"Fabricación de productos textiles, excepto prendas de vestir",4097.168,5252.15425
 1993-01-01,3141,"Confección de alfombras, blancos y similares",721.9825,110.7665
 1993-04-01,3141,"Confección de alfombras, blancos y similares",688.1475,98.9955
 1993-07-01,3141,"Confección de alfombras, blancos y similares",677.236,104.52025
@@ -5451,7 +5491,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3141,"Confección de alfombras, blancos y similares",945.6725,1286.872
 2025-07-01,3141,"Confección de alfombras, blancos y similares",831.856,1146.0505
 2025-10-01,3141,"Confección de alfombras, blancos y similares",931.267,1266.97925
-2026-01-01,3141,"Confección de alfombras, blancos y similares",852.628,1162.05925
+2026-01-01,3141,"Confección de alfombras, blancos y similares",851.50325,1160.66975
+2026-04-01,3141,"Confección de alfombras, blancos y similares",897.3655,1234.9605
 1993-01-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",2376.379,493.627
 1993-04-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",2847.81075,594.15575
 1993-07-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",3242.47575,715.33725
@@ -5584,7 +5625,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",3284.71675,4119.132
 2025-07-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",3349.05925,4183.679
 2025-10-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",2981.831,3716.3665
-2026-01-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",2649.974,3306.288
+2026-01-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",2649.8875,3306.19175
+2026-04-01,3149,"Fabricación de otros productos textiles, excepto prendas de vestir",3199.8025,4017.19375
 1993-01-01,315,Fabricación de prendas de vestir,13961.95475,2197.7255
 1993-04-01,315,Fabricación de prendas de vestir,14940.09225,2395.3475
 1993-07-01,315,Fabricación de prendas de vestir,14848.01,2423.97375
@@ -5717,7 +5759,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,315,Fabricación de prendas de vestir,12097.2495,16409.002
 2025-07-01,315,Fabricación de prendas de vestir,12806.77825,17299.47825
 2025-10-01,315,Fabricación de prendas de vestir,12834.101,17427.52875
-2026-01-01,315,Fabricación de prendas de vestir,11590.79425,15901.8795
+2026-01-01,315,Fabricación de prendas de vestir,11595.03625,15907.2945
+2026-04-01,315,Fabricación de prendas de vestir,11698.464,16193.846
 1993-01-01,3151,Fabricación de prendas de vestir de tejido de punto,2241.77925,415.35225
 1993-04-01,3151,Fabricación de prendas de vestir de tejido de punto,2304.062,453.04375
 1993-07-01,3151,Fabricación de prendas de vestir de tejido de punto,2207.30325,405.263
@@ -5850,7 +5893,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3151,Fabricación de prendas de vestir de tejido de punto,1025.1725,1557.45175
 2025-07-01,3151,Fabricación de prendas de vestir de tejido de punto,1020.2725,1535.61925
 2025-10-01,3151,Fabricación de prendas de vestir de tejido de punto,1088.80875,1660.851
-2026-01-01,3151,Fabricación de prendas de vestir de tejido de punto,1039.0345,1604.9725
+2026-01-01,3151,Fabricación de prendas de vestir de tejido de punto,1041.25325,1608.62725
+2026-04-01,3151,Fabricación de prendas de vestir de tejido de punto,989.092,1548.7895
 1993-01-01,3152,Confección de prendas de vestir,11409.26975,1734.95275
 1993-04-01,3152,Confección de prendas de vestir,12293.5795,1890.0535
 1993-07-01,3152,Confección de prendas de vestir,12239.04575,1955.66725
@@ -5983,7 +6027,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3152,Confección de prendas de vestir,10477.837,14059.10075
 2025-07-01,3152,Confección de prendas de vestir,11112.12625,14873.24925
 2025-10-01,3152,Confección de prendas de vestir,11045.97225,14846.48225
-2026-01-01,3152,Confección de prendas de vestir,9938.427,13470.26125
+2026-01-01,3152,Confección de prendas de vestir,9940.4695,13472.05475
+2026-04-01,3152,Confección de prendas de vestir,10064.796,13768.93625
 1993-01-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,310.90575,47.4205
 1993-04-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,342.45075,52.25025
 1993-07-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,401.661,63.0435
@@ -6116,7 +6161,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,594.24,792.4495
 2025-07-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,674.3795,890.60975
 2025-10-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,699.32,920.1955
-2026-01-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,613.33275,826.64575
+2026-01-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,613.3135,826.6125
+2026-04-01,3159,Confección de accesorios de vestir y otras prendas de vestir no clasificados en otra parte,644.576,876.12025
 1993-01-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",10735.37125,1453.289
 1993-04-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",9869.65425,1391.05325
 1993-07-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",10025.441,1463.46025
@@ -6249,7 +6295,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",5909.22975,7884.61275
 2025-07-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",6322.7165,8447.274
 2025-10-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",5863.4465,7876.88
-2026-01-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",5513.0685,7472.28775
+2026-01-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",5513.97075,7473.95375
+2026-04-01,316,"Curtido y acabado de cuero y piel, y fabricación de productos de cuero, piel y materiales sucedáneos",5816.20125,7958.81525
 1993-01-01,3161,Curtido y acabado de cuero y piel,1644.00325,180.877
 1993-04-01,3161,Curtido y acabado de cuero y piel,1490.2425,166.3065
 1993-07-01,3161,Curtido y acabado de cuero y piel,1730.92925,201.20775
@@ -6382,7 +6429,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3161,Curtido y acabado de cuero y piel,1233.54325,1739.81125
 2025-07-01,3161,Curtido y acabado de cuero y piel,1373.32075,1906.75175
 2025-10-01,3161,Curtido y acabado de cuero y piel,1136.07675,1577.724
-2026-01-01,3161,Curtido y acabado de cuero y piel,1155.619,1599.0045
+2026-01-01,3161,Curtido y acabado de cuero y piel,1156.869,1601.0345
+2026-04-01,3161,Curtido y acabado de cuero y piel,1226.01775,1695.47825
 1993-01-01,3162,Fabricación de calzado,5622.494,845.552
 1993-04-01,3162,Fabricación de calzado,5299.74725,852.73575
 1993-07-01,3162,Fabricación de calzado,6166.4155,1019.995
@@ -6515,7 +6563,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3162,Fabricación de calzado,3650.189,4777.8335
 2025-07-01,3162,Fabricación de calzado,3933.834,5196.47775
 2025-10-01,3162,Fabricación de calzado,3650.31075,4854.7625
-2026-01-01,3162,Fabricación de calzado,3393.767,4564.75775
+2026-01-01,3162,Fabricación de calzado,3393.4485,4564.4265
+2026-04-01,3162,Fabricación de calzado,3585.0985,4896.2475
 1993-01-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",3468.874,426.86
 1993-04-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",3079.6645,372.011
 1993-07-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",2128.09625,242.2575
@@ -6648,7 +6697,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",1025.4975,1366.968
 2025-07-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",1015.56175,1344.0445
 2025-10-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",1077.059,1444.3935
-2026-01-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",963.6825,1308.5255
+2026-01-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",963.65325,1308.49275
+2026-04-01,3169,"Fabricación de otros productos de cuero, piel y materiales sucedáneos",1005.085,1367.0895
 1993-01-01,321,Industria de la madera,13462.08825,1909.2505
 1993-04-01,321,Industria de la madera,10392.60375,1476.124
 1993-07-01,321,Industria de la madera,8054.0555,1132.70175
@@ -6781,7 +6831,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,321,Industria de la madera,7916.01675,11194.34325
 2025-07-01,321,Industria de la madera,7876.624,11113.89825
 2025-10-01,321,Industria de la madera,7431.897,10617.83025
-2026-01-01,321,Industria de la madera,7730.631,11199.53575
+2026-01-01,321,Industria de la madera,7724.31325,11189.07
+2026-04-01,321,Industria de la madera,7651.87275,11132.72075
 1993-01-01,3211,Aserrado y conservación de la madera,6573.0215,1006.094
 1993-04-01,3211,Aserrado y conservación de la madera,5360.362,815.9735
 1993-07-01,3211,Aserrado y conservación de la madera,1913.5915,288.522
@@ -6914,7 +6965,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3211,Aserrado y conservación de la madera,3644.71525,4948.08775
 2025-07-01,3211,Aserrado y conservación de la madera,3908.96375,5261.045
 2025-10-01,3211,Aserrado y conservación de la madera,3447.6755,4675.35525
-2026-01-01,3211,Aserrado y conservación de la madera,3680.86175,5102.17
+2026-01-01,3211,Aserrado y conservación de la madera,3680.83025,5102.13475
+2026-04-01,3211,Aserrado y conservación de la madera,3592.72075,4959.711
 1993-01-01,3212,Fabricación de laminados y aglutinados de madera,447.468,78.0625
 1993-04-01,3212,Fabricación de laminados y aglutinados de madera,496.58075,87.96525
 1993-07-01,3212,Fabricación de laminados y aglutinados de madera,523.453,94.34925
@@ -7047,7 +7099,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3212,Fabricación de laminados y aglutinados de madera,544.3735,713.2475
 2025-07-01,3212,Fabricación de laminados y aglutinados de madera,487.3805,649.13025
 2025-10-01,3212,Fabricación de laminados y aglutinados de madera,504.629,684.15375
-2026-01-01,3212,Fabricación de laminados y aglutinados de madera,493.759,656.63425
+2026-01-01,3212,Fabricación de laminados y aglutinados de madera,493.6555,656.51825
+2026-04-01,3212,Fabricación de laminados y aglutinados de madera,500.25775,668.03375
 1993-01-01,3219,Fabricación de otros productos de madera,6441.59875,825.094
 1993-04-01,3219,Fabricación de otros productos de madera,4535.661,572.18525
 1993-07-01,3219,Fabricación de otros productos de madera,5617.011,749.8305
@@ -7180,7 +7233,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3219,Fabricación de otros productos de madera,3726.928,5533.008
 2025-07-01,3219,Fabricación de otros productos de madera,3480.27975,5203.723
 2025-10-01,3219,Fabricación de otros productos de madera,3479.5925,5258.32125
-2026-01-01,3219,Fabricación de otros productos de madera,3556.01025,5440.7315
+2026-01-01,3219,Fabricación de otros productos de madera,3549.8275,5430.417
+2026-04-01,3219,Fabricación de otros productos de madera,3558.89425,5504.976
 1993-01-01,322,Industria del papel,11403.35625,1646.8345
 1993-04-01,322,Industria del papel,11566.902,1679.12075
 1993-07-01,322,Industria del papel,11286.02675,1645.328
@@ -7313,7 +7367,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,322,Industria del papel,25490.9895,32567.69075
 2025-07-01,322,Industria del papel,24894.96475,31769.869
 2025-10-01,322,Industria del papel,24476.804,31298.698
-2026-01-01,322,Industria del papel,24697.08825,31727.69525
+2026-01-01,322,Industria del papel,24698.3565,31729.0395
+2026-04-01,322,Industria del papel,25085.25175,32361.03025
 1993-01-01,3221,"Fabricación de pulpa, papel y cartón",4576.6445,696.782
 1993-04-01,3221,"Fabricación de pulpa, papel y cartón",5042.8,757.02975
 1993-07-01,3221,"Fabricación de pulpa, papel y cartón",4928.5305,723.27625
@@ -7446,7 +7501,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3221,"Fabricación de pulpa, papel y cartón",9070.81075,11519.48125
 2025-07-01,3221,"Fabricación de pulpa, papel y cartón",8786.00575,11185.33675
 2025-10-01,3221,"Fabricación de pulpa, papel y cartón",8855.003,11284.10925
-2026-01-01,3221,"Fabricación de pulpa, papel y cartón",8779.27125,11315.6555
+2026-01-01,3221,"Fabricación de pulpa, papel y cartón",8778.50225,11314.79125
+2026-04-01,3221,"Fabricación de pulpa, papel y cartón",8927.81425,11642.81525
 1993-01-01,3222,Fabricación de productos de cartón y papel,6826.71175,950.0525
 1993-04-01,3222,Fabricación de productos de cartón y papel,6524.102,922.091
 1993-07-01,3222,Fabricación de productos de cartón y papel,6357.49625,922.05175
@@ -7579,7 +7635,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3222,Fabricación de productos de cartón y papel,16420.17875,21048.2095
 2025-07-01,3222,Fabricación de productos de cartón y papel,16108.959,20584.53225
 2025-10-01,3222,Fabricación de productos de cartón y papel,15621.801,20014.58875
-2026-01-01,3222,Fabricación de productos de cartón y papel,15917.817,20412.03975
+2026-01-01,3222,Fabricación de productos de cartón y papel,15919.85425,20414.24825
+2026-04-01,3222,Fabricación de productos de cartón y papel,16157.4375,20718.215
 1993-01-01,323,Impresión e industrias conexas,3936.116,775.338
 1993-04-01,323,Impresión e industrias conexas,3510.1235,694.31525
 1993-07-01,323,Impresión e industrias conexas,5195.4355,1092.794
@@ -7712,7 +7769,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,323,Impresión e industrias conexas,5926.912,8688.725
 2025-07-01,323,Impresión e industrias conexas,5847.68525,8585.80175
 2025-10-01,323,Impresión e industrias conexas,6053.98375,8901.07025
-2026-01-01,323,Impresión e industrias conexas,5461.81275,8146.19075
+2026-01-01,323,Impresión e industrias conexas,5461.19875,8145.50075
+2026-04-01,323,Impresión e industrias conexas,5683.527,8645.77825
 1993-01-01,3231,Impresión e industrias conexas,3936.116,775.338
 1993-04-01,3231,Impresión e industrias conexas,3510.1235,694.31525
 1993-07-01,3231,Impresión e industrias conexas,5195.4355,1092.794
@@ -7845,7 +7903,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3231,Impresión e industrias conexas,5926.912,8688.725
 2025-07-01,3231,Impresión e industrias conexas,5847.68525,8585.80175
 2025-10-01,3231,Impresión e industrias conexas,6053.98375,8901.07025
-2026-01-01,3231,Impresión e industrias conexas,5461.81275,8146.19075
+2026-01-01,3231,Impresión e industrias conexas,5461.19875,8145.50075
+2026-04-01,3231,Impresión e industrias conexas,5683.527,8645.77825
 1993-01-01,324,Fabricación de productos derivados del petróleo y del carbón,60042.007,3186.88
 1993-04-01,324,Fabricación de productos derivados del petróleo y del carbón,61265.41675,3278.37525
 1993-07-01,324,Fabricación de productos derivados del petróleo y del carbón,64166.18525,3410.172
@@ -7978,7 +8037,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,324,Fabricación de productos derivados del petróleo y del carbón,61533.52175,52298.2395
 2025-07-01,324,Fabricación de productos derivados del petróleo y del carbón,62870.58625,51965.7755
 2025-10-01,324,Fabricación de productos derivados del petróleo y del carbón,70102.40675,56647.4935
-2026-01-01,324,Fabricación de productos derivados del petróleo y del carbón,68672.08025,56202.9615
+2026-01-01,324,Fabricación de productos derivados del petróleo y del carbón,68548.80975,56110.049
+2026-04-01,324,Fabricación de productos derivados del petróleo y del carbón,63852.23275,59706.653
 1993-01-01,3241,Fabricación de productos derivados del petróleo y del carbón,60042.007,3186.88
 1993-04-01,3241,Fabricación de productos derivados del petróleo y del carbón,61265.41675,3278.37525
 1993-07-01,3241,Fabricación de productos derivados del petróleo y del carbón,64166.18525,3410.172
@@ -8111,7 +8171,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3241,Fabricación de productos derivados del petróleo y del carbón,61533.52175,52298.2395
 2025-07-01,3241,Fabricación de productos derivados del petróleo y del carbón,62870.58625,51965.7755
 2025-10-01,3241,Fabricación de productos derivados del petróleo y del carbón,70102.40675,56647.4935
-2026-01-01,3241,Fabricación de productos derivados del petróleo y del carbón,68672.08025,56202.9615
+2026-01-01,3241,Fabricación de productos derivados del petróleo y del carbón,68548.80975,56110.049
+2026-04-01,3241,Fabricación de productos derivados del petróleo y del carbón,63852.23275,59706.653
 1993-01-01,325,Industria química,69645.9015,9134.42925
 1993-04-01,325,Industria química,72671.129,9472.99625
 1993-07-01,325,Industria química,71611.53025,9329.782
@@ -8244,7 +8305,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,325,Industria química,83310.54575,117143.4605
 2025-07-01,325,Industria química,86496.0065,120371.6165
 2025-10-01,325,Industria química,83179.17025,115850.74625
-2026-01-01,325,Industria química,84494.38,119273.5645
+2026-01-01,325,Industria química,84519.00525,119307.012
+2026-04-01,325,Industria química,85742.708,119689.8695
 1993-01-01,3251,Fabricación de productos químicos básicos,28419.28125,4250.5315
 1993-04-01,3251,Fabricación de productos químicos básicos,27974.1375,4024.206
 1993-07-01,3251,Fabricación de productos químicos básicos,27986.3725,3926.07925
@@ -8377,7 +8439,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3251,Fabricación de productos químicos básicos,18733.81675,29895.202
 2025-07-01,3251,Fabricación de productos químicos básicos,19990.21875,31252.35675
 2025-10-01,3251,Fabricación de productos químicos básicos,18050.94075,29013.5495
-2026-01-01,3251,Fabricación de productos químicos básicos,19348.255,32449.1595
+2026-01-01,3251,Fabricación de productos químicos básicos,19349.567,32450.92325
+2026-04-01,3251,Fabricación de productos químicos básicos,20367.389,30905.73675
 1993-01-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",6984.1895,911.67375
 1993-04-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",7462.039,986.79925
 1993-07-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",6856.84175,917.07625
@@ -8510,7 +8573,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",10344.8125,15807.2895
 2025-07-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",10424.217,15419.8935
 2025-10-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",10229.6335,14552.282
-2026-01-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",10083.3255,13987.5785
+2026-01-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",10085.843,13990.244
+2026-04-01,3252,"Fabricación de resinas y hules sintéticos, y fibras químicas",10398.0775,14739.9845
 1993-01-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",2813.62625,275.648
 1993-04-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",3771.143,347.00275
 1993-07-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",4228.19,372.368
@@ -8643,7 +8707,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",4412.30275,5775.90975
 2025-07-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",4875.8625,6249.042
 2025-10-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",3624.93175,4709.126
-2026-01-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",4701.16725,5945.104
+2026-01-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",4701.855,5946.31425
+2026-04-01,3253,"Fabricación de fertilizantes, pesticidas y otros agroquímicos",4280.53825,5773.9695
 1993-01-01,3254,Fabricación de productos farmacéuticos,17012.0735,1545.76775
 1993-04-01,3254,Fabricación de productos farmacéuticos,18408.5075,1741.875
 1993-07-01,3254,Fabricación de productos farmacéuticos,17648.7985,1724.32525
@@ -8776,7 +8841,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3254,Fabricación de productos farmacéuticos,20792.74025,26404.44925
 2025-07-01,3254,Fabricación de productos farmacéuticos,22273.60525,28186.862
 2025-10-01,3254,Fabricación de productos farmacéuticos,21711.93925,27772.04475
-2026-01-01,3254,Fabricación de productos farmacéuticos,22220.763,28716.14375
+2026-01-01,3254,Fabricación de productos farmacéuticos,22242.95775,28746.04725
+2026-04-01,3254,Fabricación de productos farmacéuticos,21280.564,27706.8285
 1993-01-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",4049.47475,487.25925
 1993-04-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",4053.4575,491.1695
 1993-07-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",3749.43175,456.457
@@ -8909,7 +8975,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",5745.9495,8331.73325
 2025-07-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",5977.419,8789.06175
 2025-10-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",5835.3985,8626.329
-2026-01-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",5496.378,8103.7325
+2026-01-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",5496.122,8103.44575
+2026-04-01,3255,"Fabricación de pinturas, recubrimientos y adhesivos",5936.25075,8925.26725
 1993-01-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",8211.20375,1378.55625
 1993-04-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",8598.999,1580.77725
 1993-07-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",8004.28525,1521.9255
@@ -9042,7 +9109,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",16329.23875,20778.6415
 2025-07-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",16617.43225,21145.151
 2025-10-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",16546.37025,21166.84375
-2026-01-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",16183.82375,20906.078
+2026-01-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",16181.61025,20903.3585
+2026-04-01,3256,"Fabricación de jabones, limpiadores y preparaciones de tocador",16394.58675,21594.378
 1993-01-01,3259,Fabricación de otros productos químicos,2156.0525,284.99275
 1993-04-01,3259,Fabricación de otros productos químicos,2402.8455,301.1665
 1993-07-01,3259,Fabricación de otros productos químicos,3137.6105,411.55075
@@ -9175,7 +9243,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3259,Fabricación de otros productos químicos,6951.68525,10150.23525
 2025-07-01,3259,Fabricación de otros productos químicos,6337.25175,9329.2495
 2025-10-01,3259,Fabricación de otros productos químicos,7179.95625,10010.57125
-2026-01-01,3259,Fabricación de otros productos químicos,6460.6675,9165.76825
+2026-01-01,3259,Fabricación de otros productos químicos,6461.05025,9166.679
+2026-04-01,3259,Fabricación de otros productos químicos,7085.30175,10043.705
 1993-01-01,326,Industria del plástico y del hule,22769.6805,2506.771
 1993-04-01,326,Industria del plástico y del hule,21072.64925,2379.3545
 1993-07-01,326,Industria del plástico y del hule,19756.11625,2320.04725
@@ -9308,7 +9377,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,326,Industria del plástico y del hule,41000.4165,52280.354
 2025-07-01,326,Industria del plástico y del hule,41409.278,52324.22375
 2025-10-01,326,Industria del plástico y del hule,38423.92025,48529.19325
-2026-01-01,326,Industria del plástico y del hule,38645.202,48523.689
+2026-01-01,326,Industria del plástico y del hule,38650.911,48531.80325
+2026-04-01,326,Industria del plástico y del hule,39411.00575,50287.47025
 1993-01-01,3261,Fabricación de productos de plástico,19076.91175,2001.1195
 1993-04-01,3261,Fabricación de productos de plástico,17361.85575,1871.48725
 1993-07-01,3261,Fabricación de productos de plástico,16313.6515,1850.37175
@@ -9441,7 +9511,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3261,Fabricación de productos de plástico,31730.01575,41091.818
 2025-07-01,3261,Fabricación de productos de plástico,32059.93825,41102.15375
 2025-10-01,3261,Fabricación de productos de plástico,30011.221,38406.31075
-2026-01-01,3261,Fabricación de productos de plástico,29873.8895,38053.12925
+2026-01-01,3261,Fabricación de productos de plástico,29874.473,38055.096
+2026-04-01,3261,Fabricación de productos de plástico,31161.08275,40475.54025
 1993-01-01,3262,Fabricación de productos de hule,3692.76875,505.6515
 1993-04-01,3262,Fabricación de productos de hule,3710.7935,507.86725
 1993-07-01,3262,Fabricación de productos de hule,3442.46475,469.6755
@@ -9574,7 +9645,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3262,Fabricación de productos de hule,9270.40075,11188.536
 2025-07-01,3262,Fabricación de productos de hule,9349.33975,11222.07
 2025-10-01,3262,Fabricación de productos de hule,8412.69925,10122.8825
-2026-01-01,3262,Fabricación de productos de hule,8771.3125,10470.55975
+2026-01-01,3262,Fabricación de productos de hule,8776.438,10476.70725
+2026-04-01,3262,Fabricación de productos de hule,8249.923,9811.93
 1993-01-01,327,Fabricación de productos a base de minerales no metálicos,25419.328,4112.784
 1993-04-01,327,Fabricación de productos a base de minerales no metálicos,26543.35075,4319.4485
 1993-07-01,327,Fabricación de productos a base de minerales no metálicos,25781.879,4277.921
@@ -9707,7 +9779,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,327,Fabricación de productos a base de minerales no metálicos,37657.49825,55298.8905
 2025-07-01,327,Fabricación de productos a base de minerales no metálicos,37914.36925,55876.79625
 2025-10-01,327,Fabricación de productos a base de minerales no metálicos,37255.8825,55210.767
-2026-01-01,327,Fabricación de productos a base de minerales no metálicos,36396.858,54941.32475
+2026-01-01,327,Fabricación de productos a base de minerales no metálicos,36390.65025,54931.86475
+2026-04-01,327,Fabricación de productos a base de minerales no metálicos,37501.076,57311.85825
 1993-01-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,4041.81425,723.86175
 1993-04-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,3942.11275,707.87475
 1993-07-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,4159.79225,767.056
@@ -9840,7 +9913,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,6570.4835,8959.15625
 2025-07-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,6687.24275,9129.1335
 2025-10-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,6662.29125,9088.02925
-2026-01-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,6577.0395,9119.48675
+2026-01-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,6575.6265,9117.7695
+2026-04-01,3271,Fabricación de productos a base de arcillas y minerales refractarios,6590.40675,9253.78125
 1993-01-01,3272,Fabricación de vidrio y productos de vidrio,4799.85825,900.58075
 1993-04-01,3272,Fabricación de vidrio y productos de vidrio,6270.4195,1188.8055
 1993-07-01,3272,Fabricación de vidrio y productos de vidrio,5337.688,1022.0425
@@ -9973,7 +10047,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3272,Fabricación de vidrio y productos de vidrio,8387.202,11150.604
 2025-07-01,3272,Fabricación de vidrio y productos de vidrio,8515.19975,11217.7845
 2025-10-01,3272,Fabricación de vidrio y productos de vidrio,7805.709,10222.853
-2026-01-01,3272,Fabricación de vidrio y productos de vidrio,7580.6705,9998.56925
+2026-01-01,3272,Fabricación de vidrio y productos de vidrio,7585.037,10004.19475
+2026-04-01,3272,Fabricación de vidrio y productos de vidrio,8016.43025,10620.07275
 1993-01-01,3273,Fabricación de cemento y productos de concreto,13655.87275,1782.365
 1993-04-01,3273,Fabricación de cemento y productos de concreto,13576.27625,1788.425
 1993-07-01,3273,Fabricación de cemento y productos de concreto,13550.01175,1811.20125
@@ -10106,7 +10181,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3273,Fabricación de cemento y productos de concreto,18851.955,29146.2225
 2025-07-01,3273,Fabricación de cemento y productos de concreto,18905.60675,29479.35125
 2025-10-01,3273,Fabricación de cemento y productos de concreto,19198.76075,30131.5085
-2026-01-01,3273,Fabricación de cemento y productos de concreto,18345.549,29541.78575
+2026-01-01,3273,Fabricación de cemento y productos de concreto,18336.5765,29528.6275
+2026-04-01,3273,Fabricación de cemento y productos de concreto,18868.139,30742.505
 1993-01-01,3274,"Fabricación de cal, yeso y productos de yeso",938.30975,128.91475
 1993-04-01,3274,"Fabricación de cal, yeso y productos de yeso",925.9495,129.752
 1993-07-01,3274,"Fabricación de cal, yeso y productos de yeso",833.033,122.1765
@@ -10239,7 +10315,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3274,"Fabricación de cal, yeso y productos de yeso",2221.171,3193.19425
 2025-07-01,3274,"Fabricación de cal, yeso y productos de yeso",2140.7505,3073.9625
 2025-10-01,3274,"Fabricación de cal, yeso y productos de yeso",2005.23025,2913.1615
-2026-01-01,3274,"Fabricación de cal, yeso y productos de yeso",2286.80025,3366.248
+2026-01-01,3274,"Fabricación de cal, yeso y productos de yeso",2286.65825,3366.08975
+2026-04-01,3274,"Fabricación de cal, yeso y productos de yeso",2334.15525,3555.7435
 1993-01-01,3279,Fabricación de otros productos a base de minerales no metálicos,1983.473,577.06175
 1993-04-01,3279,Fabricación de otros productos a base de minerales no metálicos,1828.59275,504.59125
 1993-07-01,3279,Fabricación de otros productos a base de minerales no metálicos,1901.354,555.44475
@@ -10372,7 +10449,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3279,Fabricación de otros productos a base de minerales no metálicos,1626.68675,2849.7135
 2025-07-01,3279,Fabricación de otros productos a base de minerales no metálicos,1665.5695,2976.5645
 2025-10-01,3279,Fabricación de otros productos a base de minerales no metálicos,1583.89125,2855.21475
-2026-01-01,3279,Fabricación de otros productos a base de minerales no metálicos,1606.79875,2915.235
+2026-01-01,3279,Fabricación de otros productos a base de minerales no metálicos,1606.752,2915.18325
+2026-04-01,3279,Fabricación de otros productos a base de minerales no metálicos,1691.94475,3139.75575
 1993-01-01,331,Industrias metálicas básicas,44297.948,3316.28775
 1993-04-01,331,Industrias metálicas básicas,44279.85425,3273.5745
 1993-07-01,331,Industrias metálicas básicas,42836.165,3132.2025
@@ -10505,7 +10583,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,331,Industrias metálicas básicas,62268.97475,91014.04675
 2025-07-01,331,Industrias metálicas básicas,62944.6375,91702.837
 2025-10-01,331,Industrias metálicas básicas,61177.1505,97075.4135
-2026-01-01,331,Industrias metálicas básicas,64560.69325,108283.9515
+2026-01-01,331,Industrias metálicas básicas,64589.052,108401.83775
+2026-04-01,331,Industrias metálicas básicas,61959.896,100137.60875
 1993-01-01,3311,Industria básica del hierro y del acero,10349.8355,920.8925
 1993-04-01,3311,Industria básica del hierro y del acero,9974.793,884.729
 1993-07-01,3311,Industria básica del hierro y del acero,9832.93275,879.837
@@ -10638,7 +10717,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3311,Industria básica del hierro y del acero,9992.69675,11627.894
 2025-07-01,3311,Industria básica del hierro y del acero,9754.91,11151.79725
 2025-10-01,3311,Industria básica del hierro y del acero,10208.72,11352.16575
-2026-01-01,3311,Industria básica del hierro y del acero,10998.3515,12300.998
+2026-01-01,3311,Industria básica del hierro y del acero,10997.945,12300.54525
+2026-04-01,3311,Industria básica del hierro y del acero,10666.2175,12289.63425
 1993-01-01,3312,Fabricación de productos de hierro y acero,8234.462,844.04575
 1993-04-01,3312,Fabricación de productos de hierro y acero,6274.591,677.1005
 1993-07-01,3312,Fabricación de productos de hierro y acero,5719.98825,560.85775
@@ -10771,7 +10851,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3312,Fabricación de productos de hierro y acero,21004.944,22871.3865
 2025-07-01,3312,Fabricación de productos de hierro y acero,20699.6695,22406.84825
 2025-10-01,3312,Fabricación de productos de hierro y acero,20695.1915,22366.028
-2026-01-01,3312,Fabricación de productos de hierro y acero,22137.89125,24024.625
+2026-01-01,3312,Fabricación de productos de hierro y acero,22134.68,24021.08125
+2026-04-01,3312,Fabricación de productos de hierro y acero,22156.44625,24778.2265
 1993-01-01,3313,Industria básica del aluminio,971.72675,169.00025
 1993-04-01,3313,Industria básica del aluminio,1391.133,244.78075
 1993-07-01,3313,Industria básica del aluminio,1302.79,233.7745
@@ -10904,7 +10985,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3313,Industria básica del aluminio,3402.63425,5258.7205
 2025-07-01,3313,Industria básica del aluminio,3271.903,5154.15325
 2025-10-01,3313,Industria básica del aluminio,3153.3545,5176.5615
-2026-01-01,3313,Industria básica del aluminio,3231.81475,5694.1645
+2026-01-01,3313,Industria básica del aluminio,3231.621,5693.94725
+2026-04-01,3313,Industria básica del aluminio,3197.458,6203.77725
 1993-01-01,3314,"Industrias de metales no ferrosos, excepto aluminio",22052.75775,1139.72675
 1993-04-01,3314,"Industrias de metales no ferrosos, excepto aluminio",23838.43375,1210.06075
 1993-07-01,3314,"Industrias de metales no ferrosos, excepto aluminio",23234.975,1210.24375
@@ -11037,7 +11119,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3314,"Industrias de metales no ferrosos, excepto aluminio",22196.0655,43423.52875
 2025-07-01,3314,"Industrias de metales no ferrosos, excepto aluminio",23476.54025,45290.832
 2025-10-01,3314,"Industrias de metales no ferrosos, excepto aluminio",21950.11375,51325.856
-2026-01-01,3314,"Industrias de metales no ferrosos, excepto aluminio",22579.19375,59042.48875
+2026-01-01,3314,"Industrias de metales no ferrosos, excepto aluminio",22611.505,59164.742
+2026-04-01,3314,"Industrias de metales no ferrosos, excepto aluminio",19652.36825,48778.31925
 1993-01-01,3315,Moldeo por fundición de piezas metálicas,2689.166,242.6225
 1993-04-01,3315,Moldeo por fundición de piezas metálicas,2800.9035,256.9035
 1993-07-01,3315,Moldeo por fundición de piezas metálicas,2745.479,247.4895
@@ -11170,7 +11253,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3315,Moldeo por fundición de piezas metálicas,5672.63425,7832.517
 2025-07-01,3315,Moldeo por fundición de piezas metálicas,5741.61475,7699.20625
 2025-10-01,3315,Moldeo por fundición de piezas metálicas,5169.77075,6854.80225
-2026-01-01,3315,Moldeo por fundición de piezas metálicas,5613.442,7221.67525
+2026-01-01,3315,Moldeo por fundición de piezas metálicas,5613.301,7221.522
+2026-04-01,3315,Moldeo por fundición de piezas metálicas,6287.406,8087.6515
 1993-01-01,332,Fabricación de productos metálicos,30972.42225,3073.5625
 1993-04-01,332,Fabricación de productos metálicos,25382.6135,2694.1435
 1993-07-01,332,Fabricación de productos metálicos,29389.76925,3087.337
@@ -11303,7 +11387,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,332,Fabricación de productos metálicos,40034.327,58034.41025
 2025-07-01,332,Fabricación de productos metálicos,40658.1055,58456.50325
 2025-10-01,332,Fabricación de productos metálicos,38821.7005,55822.4475
-2026-01-01,332,Fabricación de productos metálicos,38815.98075,55889.38
+2026-01-01,332,Fabricación de productos metálicos,38821.83875,55901.28025
+2026-04-01,332,Fabricación de productos metálicos,39064.91,56915.3015
 1993-01-01,3321,Fabricación de productos metálicos forjados y troquelados,1229.2085,204.185
 1993-04-01,3321,Fabricación de productos metálicos forjados y troquelados,1318.0455,220.58225
 1993-07-01,3321,Fabricación de productos metálicos forjados y troquelados,1174.85625,198.02525
@@ -11436,7 +11521,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3321,Fabricación de productos metálicos forjados y troquelados,1606.5005,2027.448
 2025-07-01,3321,Fabricación de productos metálicos forjados y troquelados,1471.56725,1811.553
 2025-10-01,3321,Fabricación de productos metálicos forjados y troquelados,1311.81775,1590.0795
-2026-01-01,3321,Fabricación de productos metálicos forjados y troquelados,1355.11325,1617.63625
+2026-01-01,3321,Fabricación de productos metálicos forjados y troquelados,1355.0715,1617.591
+2026-04-01,3321,Fabricación de productos metálicos forjados y troquelados,1442.35225,1710.721
 1993-01-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,1906.26725,221.1235
 1993-04-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,1730.2425,200.2765
 1993-07-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,1530.51425,189.65275
@@ -11569,7 +11655,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,4528.683,5801.88575
 2025-07-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,4642.562,5953.9185
 2025-10-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,4689.8505,6060.77275
-2026-01-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,4998.48125,6473.0635
+2026-01-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,4998.4295,6473.00525
+2026-04-01,3322,Fabricación de herramientas de mano sin motor y utensilios de cocina metálicos,4839.64125,6310.54675
 1993-01-01,3323,Fabricación de estructuras metálicas y productos de herrería,11606.59325,954.79925
 1993-04-01,3323,Fabricación de estructuras metálicas y productos de herrería,8726.8955,775.3315
 1993-07-01,3323,Fabricación de estructuras metálicas y productos de herrería,12641.87,1150.14675
@@ -11702,7 +11789,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3323,Fabricación de estructuras metálicas y productos de herrería,7237.6605,11319.492
 2025-07-01,3323,Fabricación de estructuras metálicas y productos de herrería,7345.26725,11509.296
 2025-10-01,3323,Fabricación de estructuras metálicas y productos de herrería,7141.391,11227.06925
-2026-01-01,3323,Fabricación de estructuras metálicas y productos de herrería,6661.98325,10622.977
+2026-01-01,3323,Fabricación de estructuras metálicas y productos de herrería,6661.13025,10622.01975
+2026-04-01,3323,Fabricación de estructuras metálicas y productos de herrería,6587.27925,10530.4375
 1993-01-01,3324,"Fabricación de calderas, tanques y envases metálicos",4622.6925,472.08475
 1993-04-01,3324,"Fabricación de calderas, tanques y envases metálicos",3484.70525,381.58625
 1993-07-01,3324,"Fabricación de calderas, tanques y envases metálicos",2689.41525,304.18075
@@ -11835,7 +11923,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3324,"Fabricación de calderas, tanques y envases metálicos",3139.6,4417.88575
 2025-07-01,3324,"Fabricación de calderas, tanques y envases metálicos",3136.568,4338.971
 2025-10-01,3324,"Fabricación de calderas, tanques y envases metálicos",3032.5375,4205.5
-2026-01-01,3324,"Fabricación de calderas, tanques y envases metálicos",3198.0515,4356.6525
+2026-01-01,3324,"Fabricación de calderas, tanques y envases metálicos",3197.61875,4356.1665
+2026-04-01,3324,"Fabricación de calderas, tanques y envases metálicos",3332.86975,4525.55325
 1993-01-01,3325,Fabricación de herrajes y cerraduras,1162.4295,100.89225
 1993-04-01,3325,Fabricación de herrajes y cerraduras,615.17725,54.02575
 1993-07-01,3325,Fabricación de herrajes y cerraduras,795.17475,70.72575
@@ -11968,7 +12057,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3325,Fabricación de herrajes y cerraduras,2226.84925,3130.574
 2025-07-01,3325,Fabricación de herrajes y cerraduras,2297.9135,3263.315
 2025-10-01,3325,Fabricación de herrajes y cerraduras,2112.14075,3019.16625
-2026-01-01,3325,Fabricación de herrajes y cerraduras,2173.693,3111.1325
+2026-01-01,3325,Fabricación de herrajes y cerraduras,2173.67575,3111.114
+2026-04-01,3325,Fabricación de herrajes y cerraduras,2212.866,3162.322
 1993-01-01,3326,"Fabricación de alambre, productos de alambre y resortes",2380.7245,331.274
 1993-04-01,3326,"Fabricación de alambre, productos de alambre y resortes",2330.27175,325.752
 1993-07-01,3326,"Fabricación de alambre, productos de alambre y resortes",2074.636,289.5605
@@ -12101,7 +12191,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3326,"Fabricación de alambre, productos de alambre y resortes",3409.015,4948.00375
 2025-07-01,3326,"Fabricación de alambre, productos de alambre y resortes",3061.425,4320.893
 2025-10-01,3326,"Fabricación de alambre, productos de alambre y resortes",2976.83025,4198.38675
-2026-01-01,3326,"Fabricación de alambre, productos de alambre y resortes",3336.47925,4743.10025
+2026-01-01,3326,"Fabricación de alambre, productos de alambre y resortes",3336.3955,4743.00675
+2026-04-01,3326,"Fabricación de alambre, productos de alambre y resortes",3349.1145,4912.9505
 1993-01-01,3327,Maquinado de piezas y fabricación de tornillos,1131.48675,146.8025
 1993-04-01,3327,Maquinado de piezas y fabricación de tornillos,1217.2245,160.20475
 1993-07-01,3327,Maquinado de piezas y fabricación de tornillos,1398.3055,193.449
@@ -12234,7 +12325,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3327,Maquinado de piezas y fabricación de tornillos,4203.2255,8281.42425
 2025-07-01,3327,Maquinado de piezas y fabricación de tornillos,4250.76475,8363.9375
 2025-10-01,3327,Maquinado de piezas y fabricación de tornillos,4310.73875,8339.624
-2026-01-01,3327,Maquinado de piezas y fabricación de tornillos,4000.98475,8068.663
+2026-01-01,3327,Maquinado de piezas y fabricación de tornillos,3990.10925,8057.851
+2026-04-01,3327,Maquinado de piezas y fabricación de tornillos,4174.77325,8565.81475
 1993-01-01,3328,Recubrimientos y terminados metálicos,454.374,74.4685
 1993-04-01,3328,Recubrimientos y terminados metálicos,432.36375,71.15175
 1993-07-01,3328,Recubrimientos y terminados metálicos,500.887,82.3515
@@ -12367,7 +12459,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3328,Recubrimientos y terminados metálicos,3575.09025,4404.32425
 2025-07-01,3328,Recubrimientos y terminados metálicos,3830.92125,4720.44425
 2025-10-01,3328,Recubrimientos y terminados metálicos,3266.2355,3972.5495
-2026-01-01,3328,Recubrimientos y terminados metálicos,3613.5975,4353.53175
+2026-01-01,3328,Recubrimientos y terminados metálicos,3612.5665,4352.37225
+2026-04-01,3328,Recubrimientos y terminados metálicos,3303.135,4078.064
 1993-01-01,3329,Fabricación de otros productos metálicos,6478.646,567.93275
 1993-04-01,3329,Fabricación de otros productos metálicos,5527.6875,505.23275
 1993-07-01,3329,Fabricación de otros productos metálicos,6584.11025,609.24475
@@ -12500,7 +12593,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3329,Fabricación de otros productos metálicos,10107.703,13703.3725
 2025-07-01,3329,Fabricación de otros productos metálicos,10621.1165,14174.175
 2025-10-01,3329,Fabricación de otros productos metálicos,9980.1585,13209.2995
-2026-01-01,3329,Fabricación de otros productos metálicos,9477.597,12542.62325
+2026-01-01,3329,Fabricación de otros productos metálicos,9496.84175,12568.15375
+2026-04-01,3329,Fabricación de otros productos metálicos,9822.87875,13118.89175
 1993-01-01,333,Fabricación de maquinaria y equipo,41311.237,5342.2615
 1993-04-01,333,Fabricación de maquinaria y equipo,42070.41375,5748.72325
 1993-07-01,333,Fabricación de maquinaria y equipo,43830.919,6385.56225
@@ -12633,7 +12727,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,333,Fabricación de maquinaria y equipo,55296.891,84167.095
 2025-07-01,333,Fabricación de maquinaria y equipo,54453.183,80784.0545
 2025-10-01,333,Fabricación de maquinaria y equipo,50043.40425,73901.2775
-2026-01-01,333,Fabricación de maquinaria y equipo,54544.7955,77901.39375
+2026-01-01,333,Fabricación de maquinaria y equipo,54585.7375,77948.107
+2026-04-01,333,Fabricación de maquinaria y equipo,57279.04725,83173.66325
 1993-01-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",5085.506,678.8595
 1993-04-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",3636.1825,497.86075
 1993-07-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",4534.42725,653.65375
@@ -12766,7 +12861,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",11071.5905,21579.723
 2025-07-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",10068.96775,19559.1925
 2025-10-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",9046.78275,18069.7915
-2026-01-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",10524.48125,19576.2565
+2026-01-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",10557.08475,19611.59225
+2026-04-01,3331,"Fabricación de maquinaria y equipo agropecuario, para la construcción y para la industria extractiva",12171.50425,22193.04625
 1993-01-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",23816.6945,3519.704
 1993-04-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",26928.42375,4106.173
 1993-07-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",25214.231,4258.89625
@@ -12899,7 +12995,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",3072.44975,4393.54275
 2025-07-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",3319.314,4592.37025
 2025-10-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",3219.8305,4433.7275
-2026-01-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",3566.051,5065.058
+2026-01-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",3566.0245,5065.05725
+2026-04-01,3332,"Fabricación de maquinaria y equipo para las industrias manufactureras, excepto la metalmecánica",3033.21975,4414.526
 1993-01-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,564.4855,66.583
 1993-04-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,684.77375,89.965
 1993-07-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,976.60975,144.03
@@ -13032,7 +13129,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,1906.856,2610.90725
 2025-07-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,1774.533,2430.45625
 2025-10-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,1631.3955,2254.81075
-2026-01-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,1970.4495,2533.289
+2026-01-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,1968.25925,2530.76925
+2026-04-01,3333,Fabricación de maquinaria y equipo para el comercio y los servicios,2279.4725,2948.12725
 1993-01-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",1950.12375,283.30575
 1993-04-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",2424.29075,355.5215
 1993-07-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",3133.78875,471.68425
@@ -13165,7 +13263,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",14517.29025,22249.9325
 2025-07-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",14827.33725,22086.33075
 2025-10-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",12113.327,17994.22825
-2026-01-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",13101.76375,19159.19575
+2026-01-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",13112.61625,19173.42675
+2026-04-01,3334,"Fabricación de equipo de aire acondicionado, calefacción, y de refrigeración industrial y comercial",14298.3785,20999.7525
 1993-01-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,1275.25275,118.3115
 1993-04-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,757.7625,75.3825
 1993-07-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,785.09725,84.43825
@@ -13298,7 +13397,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,672.677,863.41475
 2025-07-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,702.26075,877.24125
 2025-10-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,674.7135,837.87625
-2026-01-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,671.5665,813.20625
+2026-01-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,671.48625,813.11625
+2026-04-01,3335,Fabricación de maquinaria y equipo para la industria metalmecánica,747.38325,921.4235
 1993-01-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",2993.55975,229.082
 1993-04-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",2870.904,218.63475
 1993-07-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",3321.78775,255.91475
@@ -13431,7 +13531,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",12177.8725,18386.7425
 2025-07-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",11571.23675,16998.91975
 2025-10-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",11164.68775,16047.469
-2026-01-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",12611.84775,16704.5195
+2026-01-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",12611.8285,16704.498
+2026-04-01,3336,"Fabricación de motores de combustión interna, turbinas y transmisiones",12946.85475,17986.44925
 1993-01-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,5625.61475,446.41575
 1993-04-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,4768.0765,405.18575
 1993-07-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,5864.97725,516.945
@@ -13564,7 +13665,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,11878.155,14082.83225
 2025-07-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,12189.5335,14239.54375
 2025-10-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,12192.66725,14263.37425
-2026-01-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,12098.63575,14049.86875
+2026-01-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,12098.438,14049.64725
+2026-04-01,3339,Fabricación de otra maquinaria y equipo para la industria en general,11802.23425,13710.3385
 1993-01-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",59798.206,7642.44275
 1993-04-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",67005.049,8693.433
 1993-07-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",78961.20025,10178.3945
@@ -13697,7 +13799,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",126560.52775,165572.56225
 2025-07-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",123223.86725,163247.90375
 2025-10-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",123285.8955,159999.423
-2026-01-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",116980.56225,148806.50375
+2026-01-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",116979.288,148805.40075
+2026-04-01,334,"Fabricación de equipo de computación, comunicación, medición y de otros equipos, componentes y accesorios electrónicos",129340.6495,161763.50425
 1993-01-01,3341,Fabricación de computadoras y equipo periférico,2901.5105,716.0525
 1993-04-01,3341,Fabricación de computadoras y equipo periférico,3373.4085,845.071
 1993-07-01,3341,Fabricación de computadoras y equipo periférico,2706.59875,698.646
@@ -13830,7 +13933,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3341,Fabricación de computadoras y equipo periférico,52459.78325,55566.63025
 2025-07-01,3341,Fabricación de computadoras y equipo periférico,41510.23025,45104.3475
 2025-10-01,3341,Fabricación de computadoras y equipo periférico,41916.4505,44614.84575
-2026-01-01,3341,Fabricación de computadoras y equipo periférico,40828.60675,42715.896
+2026-01-01,3341,Fabricación de computadoras y equipo periférico,40828.59175,42715.8795
+2026-04-01,3341,Fabricación de computadoras y equipo periférico,48476.602,48373.11425
 1993-01-01,3342,Fabricación de equipo de comunicación,42362.604,4832.60275
 1993-04-01,3342,Fabricación de equipo de comunicación,47089.00075,5401.0265
 1993-07-01,3342,Fabricación de equipo de comunicación,55126.16925,6387.01825
@@ -13963,7 +14067,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3342,Fabricación de equipo de comunicación,17194.35175,25418.98175
 2025-07-01,3342,Fabricación de equipo de comunicación,19234.56325,27202.64675
 2025-10-01,3342,Fabricación de equipo de comunicación,14935.6145,21373.8415
-2026-01-01,3342,Fabricación de equipo de comunicación,16939.51675,23308.01375
+2026-01-01,3342,Fabricación de equipo de comunicación,16938.454,23307.14725
+2026-04-01,3342,Fabricación de equipo de comunicación,18347.28275,24993.205
 1993-01-01,3343,Fabricación de equipo de audio y de video,5788.36975,1074.75
 1993-04-01,3343,Fabricación de equipo de audio y de video,5691.34875,1184.80125
 1993-07-01,3343,Fabricación de equipo de audio y de video,5441.60325,1127.60675
@@ -14096,7 +14201,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3343,Fabricación de equipo de audio y de video,18266.53675,30735.73425
 2025-07-01,3343,Fabricación de equipo de audio y de video,20459.3945,33926.67375
 2025-10-01,3343,Fabricación de equipo de audio y de video,19427.15325,31989.0865
-2026-01-01,3343,Fabricación de equipo de audio y de video,17485.4355,28357.551
+2026-01-01,3343,Fabricación de equipo de audio y de video,17485.42825,28357.54325
+2026-04-01,3343,Fabricación de equipo de audio y de video,19090.7245,31220.511
 1993-01-01,3344,Fabricación de componentes electrónicos,6987.4595,813.23025
 1993-04-01,3344,Fabricación de componentes electrónicos,9348.688,1075.66275
 1993-07-01,3344,Fabricación de componentes electrónicos,13569.1345,1642.58325
@@ -14229,7 +14335,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3344,Fabricación de componentes electrónicos,32253.3025,43842.021
 2025-07-01,3344,Fabricación de componentes electrónicos,34745.087,46075.80925
 2025-10-01,3344,Fabricación de componentes electrónicos,40448.17825,52320.976
-2026-01-01,3344,Fabricación de componentes electrónicos,35441.17725,45309.6615
+2026-01-01,3344,Fabricación de componentes electrónicos,35441.05925,45309.52875
+2026-04-01,3344,Fabricación de componentes electrónicos,37017.60275,47747.82775
 1993-01-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",1540.6205,113.7795
 1993-04-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",1311.94075,96.62725
 1993-07-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",1745.42725,144.469
@@ -14362,7 +14469,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",5588.314,8910.25075
 2025-07-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",6280.14825,9618.58825
 2025-10-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",5717.4255,8589.08575
-2026-01-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",5455.487,8049.12275
+2026-01-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",5455.41575,8049.04325
+2026-04-01,3345,"Fabricación de instrumentos de medición, control, navegación, y equipo médico electrónico",5541.28275,8327.1835
 1993-01-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,217.64175,92.02775
 1993-04-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,190.66225,90.24425
 1993-07-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,372.26725,178.07125
@@ -14496,6 +14604,7 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-07-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,994.444,1319.83825
 2025-10-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,841.0735,1111.5875
 2026-01-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,830.339,1066.25875
+2026-04-01,3346,Fabricación y reproducción de medios magnéticos y ópticos,867.15475,1101.66275
 1993-01-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",48201.604,3522.97175
 1993-04-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",33115.096,3077.35675
 1993-07-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",53690.04475,4153.25625
@@ -14628,7 +14737,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",53388.368,73128.056
 2025-07-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",52865.80775,72351.16125
 2025-10-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",52981.59475,71756.16575
-2026-01-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",49120.82725,67064.8945
+2026-01-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",49165.43625,67140.7185
+2026-04-01,335,"Fabricación de accesorios, aparatos eléctricos y equipo de generación de energía eléctrica",50013.45725,69140.30725
 1993-01-01,3351,Fabricación de accesorios de iluminación,34279.59025,1452.92475
 1993-04-01,3351,Fabricación de accesorios de iluminación,18988.75575,854.7225
 1993-07-01,3351,Fabricación de accesorios de iluminación,37078.17575,1628.1935
@@ -14761,7 +14871,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3351,Fabricación de accesorios de iluminación,4041.36575,4779.961
 2025-07-01,3351,Fabricación de accesorios de iluminación,4003.68925,4808.66925
 2025-10-01,3351,Fabricación de accesorios de iluminación,4714.642,5253.21575
-2026-01-01,3351,Fabricación de accesorios de iluminación,4188.8115,4426.877
+2026-01-01,3351,Fabricación de accesorios de iluminación,4188.7785,4426.84
+2026-04-01,3351,Fabricación de accesorios de iluminación,3768.531,4048.897
 1993-01-01,3352,Fabricación de aparatos eléctricos de uso doméstico,2964.15775,569.028
 1993-04-01,3352,Fabricación de aparatos eléctricos de uso doméstico,4100.90125,821.96625
 1993-07-01,3352,Fabricación de aparatos eléctricos de uso doméstico,3948.36225,784.97975
@@ -14894,7 +15005,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3352,Fabricación de aparatos eléctricos de uso doméstico,15240.4905,19963.82675
 2025-07-01,3352,Fabricación de aparatos eléctricos de uso doméstico,14894.242,19433.399
 2025-10-01,3352,Fabricación de aparatos eléctricos de uso doméstico,15291.967,19815.1075
-2026-01-01,3352,Fabricación de aparatos eléctricos de uso doméstico,13788.01825,17894.981
+2026-01-01,3352,Fabricación de aparatos eléctricos de uso doméstico,13828.1085,17962.83525
+2026-04-01,3352,Fabricación de aparatos eléctricos de uso doméstico,13633.64425,17479.9725
 1993-01-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,5257.4625,732.42575
 1993-04-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,3327.979,466.8935
 1993-07-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,4869.51025,711.882
@@ -15027,7 +15139,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,18280.95325,25871.9575
 2025-07-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,17957.37175,25140.80275
 2025-10-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,17930.72225,24871.543
-2026-01-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,15827.3795,22093.71575
+2026-01-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,15827.027,22093.3245
+2026-04-01,3353,Fabricación de equipo de generación y distribución de energía eléctrica,16954.02375,23762.6735
 1993-01-01,3359,Fabricación de otros equipos y accesorios eléctricos,5700.3935,768.59325
 1993-04-01,3359,Fabricación de otros equipos y accesorios eléctricos,6697.46,933.7745
 1993-07-01,3359,Fabricación de otros equipos y accesorios eléctricos,7793.9965,1028.201
@@ -15160,7 +15273,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3359,Fabricación de otros equipos y accesorios eléctricos,15825.5585,22512.31075
 2025-07-01,3359,Fabricación de otros equipos y accesorios eléctricos,16010.50475,22968.29025
 2025-10-01,3359,Fabricación de otros equipos y accesorios eléctricos,15044.2635,21816.2995
-2026-01-01,3359,Fabricación de otros equipos y accesorios eléctricos,15316.618,22649.32075
+2026-01-01,3359,Fabricación de otros equipos y accesorios eléctricos,15321.52225,22657.71875
+2026-04-01,3359,Fabricación de otros equipos y accesorios eléctricos,15657.25825,23848.76425
 1993-01-01,336,Fabricación de equipo de transporte,75973.70025,8395.66775
 1993-04-01,336,Fabricación de equipo de transporte,72205.76475,8078.70975
 1993-07-01,336,Fabricación de equipo de transporte,62661.54525,7036.88875
@@ -15293,7 +15407,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,336,Fabricación de equipo de transporte,309960.81325,399648.53075
 2025-07-01,336,Fabricación de equipo de transporte,294812.12,376561.62175
 2025-10-01,336,Fabricación de equipo de transporte,277311.2805,351155.218
-2026-01-01,336,Fabricación de equipo de transporte,278760.05275,349446.9985
+2026-01-01,336,Fabricación de equipo de transporte,278787.62725,349483.577
+2026-04-01,336,Fabricación de equipo de transporte,304319.49875,380805.27
 1993-01-01,3361,Fabricación de automóviles y camiones,32000.18725,4116.86675
 1993-04-01,3361,Fabricación de automóviles y camiones,30021.30675,3932.69675
 1993-07-01,3361,Fabricación de automóviles y camiones,25242.3485,3328.56875
@@ -15426,7 +15541,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3361,Fabricación de automóviles y camiones,158631.18125,202248.69725
 2025-07-01,3361,Fabricación de automóviles y camiones,143285.57325,184041.8375
 2025-10-01,3361,Fabricación de automóviles y camiones,136126.772,174071.54825
-2026-01-01,3361,Fabricación de automóviles y camiones,134247.04825,171126.58925
+2026-01-01,3361,Fabricación de automóviles y camiones,134277.646,171166.5405
+2026-04-01,3361,Fabricación de automóviles y camiones,154915.59,196528.98625
 1993-01-01,3362,Fabricación de carrocerías y remolques,3757.5885,423.61725
 1993-04-01,3362,Fabricación de carrocerías y remolques,2840.405,314.918
 1993-07-01,3362,Fabricación de carrocerías y remolques,1782.04675,192.9405
@@ -15559,7 +15675,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3362,Fabricación de carrocerías y remolques,5538.55225,6442.00725
 2025-07-01,3362,Fabricación de carrocerías y remolques,5617.441,6524.653
 2025-10-01,3362,Fabricación de carrocerías y remolques,5047.284,5887.88525
-2026-01-01,3362,Fabricación de carrocerías y remolques,4639.251,5341.595
+2026-01-01,3362,Fabricación de carrocerías y remolques,4639.117,5341.44975
+2026-04-01,3362,Fabricación de carrocerías y remolques,4714.93625,5443.0125
 1993-01-01,3363,Fabricación de partes para vehículos automotores,36875.939,3411.989
 1993-04-01,3363,Fabricación de partes para vehículos automotores,35897.32725,3378.13825
 1993-07-01,3363,Fabricación de partes para vehículos automotores,32453.21275,3124.696
@@ -15692,7 +15809,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3363,Fabricación de partes para vehículos automotores,129117.398,168361.56825
 2025-07-01,3363,Fabricación de partes para vehículos automotores,128123.31775,162658.8125
 2025-10-01,3363,Fabricación de partes para vehículos automotores,118692.17575,148716.3515
-2026-01-01,3363,Fabricación de partes para vehículos automotores,123150.852,151385.52525
+2026-01-01,3363,Fabricación de partes para vehículos automotores,123148.005,151382.34375
+2026-04-01,3363,Fabricación de partes para vehículos automotores,127486.499,156953.72375
 1993-01-01,3364,Fabricación de equipo aeroespacial,1343.803,155.82125
 1993-04-01,3364,Fabricación de equipo aeroespacial,1278.339,142.583
 1993-07-01,3364,Fabricación de equipo aeroespacial,1153.43075,120.0265
@@ -15825,7 +15943,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3364,Fabricación de equipo aeroespacial,7516.14175,8800.69425
 2025-07-01,3364,Fabricación de equipo aeroespacial,8092.1005,9087.2235
 2025-10-01,3364,Fabricación de equipo aeroespacial,8286.70275,9201.906
-2026-01-01,3364,Fabricación de equipo aeroespacial,8352.90875,9129.7835
+2026-01-01,3364,Fabricación de equipo aeroespacial,8352.9085,9129.78325
+2026-04-01,3364,Fabricación de equipo aeroespacial,8582.635,9437.05175
 1993-01-01,3365,Fabricación de equipo ferroviario,824.6245,146.0755
 1993-04-01,3365,Fabricación de equipo ferroviario,787.74025,132.7785
 1993-07-01,3365,Fabricación de equipo ferroviario,647.79125,99.1715
@@ -15958,7 +16077,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3365,Fabricación de equipo ferroviario,3719.35925,6643.49125
 2025-07-01,3365,Fabricación de equipo ferroviario,3614.3785,6394.28225
 2025-10-01,3365,Fabricación de equipo ferroviario,3277.1555,5683.78375
-2026-01-01,3365,Fabricación de equipo ferroviario,2725.10325,5332.6735
+2026-01-01,3365,Fabricación de equipo ferroviario,2725.09675,5332.6665
+2026-04-01,3365,Fabricación de equipo ferroviario,2614.11625,4844.4245
 1993-01-01,3366,Fabricación de embarcaciones,821.226,75.50725
 1993-04-01,3366,Fabricación de embarcaciones,947.452,88.01475
 1993-07-01,3366,Fabricación de embarcaciones,891.66125,77.6155
@@ -16091,7 +16211,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3366,Fabricación de embarcaciones,797.45575,1136.3235
 2025-07-01,3366,Fabricación de embarcaciones,724.4675,1015.469
 2025-10-01,3366,Fabricación de embarcaciones,685.19975,965.41425
-2026-01-01,3366,Fabricación de embarcaciones,599.5745,818.73175
+2026-01-01,3366,Fabricación de embarcaciones,599.5715,818.7285
+2026-04-01,3366,Fabricación de embarcaciones,662.35375,915.87675
 1993-01-01,3369,Fabricación de otro equipo de transporte,350.332,65.79075
 1993-04-01,3369,Fabricación de otro equipo de transporte,433.1945,89.5805
 1993-07-01,3369,Fabricación de otro equipo de transporte,491.054,93.87
@@ -16224,7 +16345,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3369,Fabricación de otro equipo de transporte,4640.725,6015.749
 2025-07-01,3369,Fabricación de otro equipo de transporte,5354.8415,6839.344
 2025-10-01,3369,Fabricación de otro equipo de transporte,5195.99075,6628.329
-2026-01-01,3369,Fabricación de otro equipo de transporte,5045.315,6312.10025
+2026-01-01,3369,Fabricación de otro equipo de transporte,5045.2825,6312.06475
+2026-04-01,3369,Fabricación de otro equipo de transporte,5343.3685,6682.1945
 1993-01-01,337,"Fabricación de muebles, colchones y persianas",13137.6215,2083.2165
 1993-04-01,337,"Fabricación de muebles, colchones y persianas",11838.482,1879.9175
 1993-07-01,337,"Fabricación de muebles, colchones y persianas",12865.82325,2074.852
@@ -16357,7 +16479,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,337,"Fabricación de muebles, colchones y persianas",11760.792,17915.9385
 2025-07-01,337,"Fabricación de muebles, colchones y persianas",11867.61775,18125.38675
 2025-10-01,337,"Fabricación de muebles, colchones y persianas",12466.95875,19054.047
-2026-01-01,337,"Fabricación de muebles, colchones y persianas",11314.18325,17748.12575
+2026-01-01,337,"Fabricación de muebles, colchones y persianas",11315.2205,17750.0575
+2026-04-01,337,"Fabricación de muebles, colchones y persianas",11178.35325,17690.29475
 1993-01-01,3371,"Fabricación de muebles, excepto de oficina y estantería",11363.18125,1802.25675
 1993-04-01,3371,"Fabricación de muebles, excepto de oficina y estantería",10201.49375,1614.39775
 1993-07-01,3371,"Fabricación de muebles, excepto de oficina y estantería",11095.6185,1784.17175
@@ -16490,7 +16613,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3371,"Fabricación de muebles, excepto de oficina y estantería",7179.53875,10124.90325
 2025-07-01,3371,"Fabricación de muebles, excepto de oficina y estantería",7336.8865,10439.27475
 2025-10-01,3371,"Fabricación de muebles, excepto de oficina y estantería",7888.8375,11283.934
-2026-01-01,3371,"Fabricación de muebles, excepto de oficina y estantería",6833.2125,9965.227
+2026-01-01,3371,"Fabricación de muebles, excepto de oficina y estantería",6834.4385,9967.3695
+2026-04-01,3371,"Fabricación de muebles, excepto de oficina y estantería",6789.30375,10065.57675
 1993-01-01,3372,Fabricación de muebles de oficina y estantería,1260.34825,216.26675
 1993-04-01,3372,Fabricación de muebles de oficina y estantería,1175.73475,206.55375
 1993-07-01,3372,Fabricación de muebles de oficina y estantería,1240.72525,220.86575
@@ -16623,7 +16747,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3372,Fabricación de muebles de oficina y estantería,2493.403,4195.855
 2025-07-01,3372,Fabricación de muebles de oficina y estantería,2459.539,4105.04875
 2025-10-01,3372,Fabricación de muebles de oficina y estantería,2433.95175,4065.6715
-2026-01-01,3372,Fabricación de muebles de oficina y estantería,2390.03375,4089.85075
+2026-01-01,3372,Fabricación de muebles de oficina y estantería,2389.899,4089.70075
+2026-04-01,3372,Fabricación de muebles de oficina y estantería,2314.17425,3975.23525
 1993-01-01,3379,"Fabricación de colchones, persianas y cortineros",514.092,64.693
 1993-04-01,3379,"Fabricación de colchones, persianas y cortineros",461.2535,58.966
 1993-07-01,3379,"Fabricación de colchones, persianas y cortineros",529.4795,69.8145
@@ -16756,7 +16881,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3379,"Fabricación de colchones, persianas y cortineros",2087.85025,3595.18025
 2025-07-01,3379,"Fabricación de colchones, persianas y cortineros",2071.19225,3581.06325
 2025-10-01,3379,"Fabricación de colchones, persianas y cortineros",2144.1695,3704.4415
-2026-01-01,3379,"Fabricación de colchones, persianas y cortineros",2090.937,3693.048
+2026-01-01,3379,"Fabricación de colchones, persianas y cortineros",2090.883,3692.98725
+2026-04-01,3379,"Fabricación de colchones, persianas y cortineros",2074.87525,3649.48275
 1993-01-01,339,Otras industrias manufactureras,11072.692,1609.984
 1993-04-01,339,Otras industrias manufactureras,11925.45375,1960.32175
 1993-07-01,339,Otras industrias manufactureras,12623.065,2085.05675
@@ -16889,7 +17015,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,339,Otras industrias manufactureras,49020.30525,73696.15525
 2025-07-01,339,Otras industrias manufactureras,46012.0145,69448.76725
 2025-10-01,339,Otras industrias manufactureras,47746.3015,71668.977
-2026-01-01,339,Otras industrias manufactureras,48269.905,72796.83475
+2026-01-01,339,Otras industrias manufactureras,48244.364,72757.5785
+2026-04-01,339,Otras industrias manufactureras,47467.948,71886.4865
 1993-01-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",4018.11675,780.46625
 1993-04-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",4877.5185,1133.9775
 1993-07-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",5306.795,1204.912
@@ -17022,7 +17149,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",33111.522,50313.9835
 2025-07-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",29271.27925,44710.125
 2025-10-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",32177.85375,48587.112
-2026-01-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",34211.3725,51680.1275
+2026-01-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",34100.10525,51501.20475
+2026-04-01,3391,"Fabricación de equipo no electrónico y material desechable de uso médico, dental y para laboratorio, y artículos oftálmicos",32742.35325,49853.262
 1993-01-01,3399,Otras industrias manufactureras,7054.57525,829.51775
 1993-04-01,3399,Otras industrias manufactureras,7047.93525,826.34425
 1993-07-01,3399,Otras industrias manufactureras,7316.27,880.14475
@@ -17155,7 +17283,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,3399,Otras industrias manufactureras,15908.78325,23382.17175
 2025-07-01,3399,Otras industrias manufactureras,16740.73525,24738.64225
 2025-10-01,3399,Otras industrias manufactureras,15568.44775,23081.865
-2026-01-01,3399,Otras industrias manufactureras,14058.5325,21116.70725
+2026-01-01,3399,Otras industrias manufactureras,14144.25875,21256.37375
+2026-04-01,3399,Otras industrias manufactureras,14725.59475,22033.2245
 1993-01-01,4,Actividades terciarias,1850297.47525,229291.1955
 1993-04-01,4,Actividades terciarias,1910924.0285,241390.7175
 1993-07-01,4,Actividades terciarias,1876885.147,242277.7905
@@ -17288,7 +17417,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,4,Actividades terciarias,3847084.1505,5175319.80925
 2025-07-01,4,Actividades terciarias,3858485.8655,5222667.622
 2025-10-01,4,Actividades terciarias,3969416.9535,5424891.86425
-2026-01-01,4,Actividades terciarias,3783582.48875,5243139.07075
+2026-01-01,4,Actividades terciarias,3780121.38025,5236924.77275
+2026-04-01,4,Actividades terciarias,3937453.7065,5510468.1875
 1993-01-01,43,Comercio al por mayor,236375.65675,29821.55225
 1993-04-01,43,Comercio al por mayor,246716.9235,31538.56875
 1993-07-01,43,Comercio al por mayor,242574.4205,31194.18875
@@ -17421,7 +17551,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,43,Comercio al por mayor,565015.8545,728771.0765
 2025-07-01,43,Comercio al por mayor,596862.345,774953.974
 2025-10-01,43,Comercio al por mayor,620646.12525,814288.42025
-2026-01-01,43,Comercio al por mayor,588677.12375,783877.48125
+2026-01-01,43,Comercio al por mayor,590082.62975,785750.043
+2026-04-01,43,Comercio al por mayor,628760.36075,842649.526
 1993-01-01,46,Comercio al por menor,295177.464,36062.6845
 1993-04-01,46,Comercio al por menor,285911.269,35348.0285
 1993-07-01,46,Comercio al por menor,284093.6915,35257.21475
@@ -17554,7 +17685,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,46,Comercio al por menor,673839.29075,877310.62
 2025-07-01,46,Comercio al por menor,663733.3075,868658.766
 2025-10-01,46,Comercio al por menor,695617.523,914240.2665
-2026-01-01,46,Comercio al por menor,639320.9975,855104.57375
+2026-01-01,46,Comercio al por menor,639937.04875,855855.34075
+2026-04-01,46,Comercio al por menor,679724.908,918753.0575
 1993-01-01,48-49,"Transportes, correos y almacenamiento",189928.571,21587.68975
 1993-04-01,48-49,"Transportes, correos y almacenamiento",193811.42,22129.14
 1993-07-01,48-49,"Transportes, correos y almacenamiento",198689.4255,22783.7305
@@ -17687,7 +17819,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,48-49,"Transportes, correos y almacenamiento",493296.7035,692224.073
 2025-07-01,48-49,"Transportes, correos y almacenamiento",476872.09375,676325.26775
 2025-10-01,48-49,"Transportes, correos y almacenamiento",480247.814,694712.056
-2026-01-01,48-49,"Transportes, correos y almacenamiento",464254.80275,667258.7845
+2026-01-01,48-49,"Transportes, correos y almacenamiento",464381.73825,667385.37375
+2026-04-01,48-49,"Transportes, correos y almacenamiento",493765.2105,723879.7665
 1993-01-01,481,Transporte aéreo,5342.455,414.0715
 1993-04-01,481,Transporte aéreo,4510.73175,350.78525
 1993-07-01,481,Transporte aéreo,5764.65775,442.681
@@ -17820,7 +17953,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,481,Transporte aéreo,21118.60275,33603.40925
 2025-07-01,481,Transporte aéreo,21523.37125,36796.8795
 2025-10-01,481,Transporte aéreo,22040.1105,45862.9115
-2026-01-01,481,Transporte aéreo,20420.14775,31697.507
+2026-01-01,481,Transporte aéreo,20417.45425,31693.76975
+2026-04-01,481,Transporte aéreo,21145.64775,37618.124
 1993-01-01,482,Transporte por ferrocarril,3067.35625,527.475
 1993-04-01,482,Transporte por ferrocarril,3630.3135,616.5105
 1993-07-01,482,Transporte por ferrocarril,3714.73875,605.65275
@@ -17953,7 +18087,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,482,Transporte por ferrocarril,11703.77075,14378.5995
 2025-07-01,482,Transporte por ferrocarril,11570.037,14253.14325
 2025-10-01,482,Transporte por ferrocarril,11008.47925,13593.33675
-2026-01-01,482,Transporte por ferrocarril,10701.4705,13214.129
+2026-01-01,482,Transporte por ferrocarril,10700.90075,13213.48775
+2026-04-01,482,Transporte por ferrocarril,11366.5135,14149.47125
 1993-01-01,483,Transporte por agua,3834.5545,430.18675
 1993-04-01,483,Transporte por agua,3564.2005,399.83025
 1993-07-01,483,Transporte por agua,4412.27775,491.0645
@@ -18086,7 +18221,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,483,Transporte por agua,4071.84125,5122.704
 2025-07-01,483,Transporte por agua,4111.095,5086.1955
 2025-10-01,483,Transporte por agua,3764.23575,4640.392
-2026-01-01,483,Transporte por agua,3902.347,4954.35025
+2026-01-01,483,Transporte por agua,3902.3025,4954.302
+2026-04-01,483,Transporte por agua,4047.435,5119.52525
 1993-01-01,484,Autotransporte de carga,77678.96,10069.93475
 1993-04-01,484,Autotransporte de carga,77267.1305,10096.939
 1993-07-01,484,Autotransporte de carga,77585.80375,10151.00625
@@ -18219,7 +18355,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,484,Autotransporte de carga,242722.86275,337861.62875
 2025-07-01,484,Autotransporte de carga,243191.89025,341373.23525
 2025-10-01,484,Autotransporte de carga,244384.8595,345254.7065
-2026-01-01,484,Autotransporte de carga,238713.4535,342685.696
+2026-01-01,484,Autotransporte de carga,238858.662,342894.06975
+2026-04-01,484,Autotransporte de carga,250902.294,362480.10475
 1993-01-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",70557.9735,7128.8815
 1993-04-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",75825.8475,7770.5825
 1993-07-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",74662.1965,7787.38825
@@ -18352,7 +18489,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",134102.8545,177025.0345
 2025-07-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",121002.272,161300.05075
 2025-10-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",121882.3245,165366.287
-2026-01-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",121117.233,166623.027
+2026-01-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",121114.02225,166619.3735
+2026-04-01,485,"Transporte terrestre de pasajeros, excepto por ferrocarril",133236.08425,185973.405
 1993-01-01,486,Transporte por ductos,4966.04025,277.63525
 1993-04-01,486,Transporte por ductos,5108.051,288.1315
 1993-07-01,486,Transporte por ductos,5301.759,295.03875
@@ -18485,7 +18623,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,486,Transporte por ductos,4270.39725,6664.8185
 2025-07-01,486,Transporte por ductos,3590.18,5660.04325
 2025-10-01,486,Transporte por ductos,3416.298,5534.42725
-2026-01-01,486,Transporte por ductos,3672.06925,5868.806
+2026-01-01,486,Transporte por ductos,3773.27425,6033.1055
+2026-04-01,486,Transporte por ductos,4471.29175,7304.4045
 1993-01-01,487,Transporte turístico,514.3645,77.98975
 1993-04-01,487,Transporte turístico,456.0615,72.90825
 1993-07-01,487,Transporte turístico,463.735,74.019
@@ -18618,7 +18757,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,487,Transporte turístico,550.4775,807.6395
 2025-07-01,487,Transporte turístico,559.97375,827.12425
 2025-10-01,487,Transporte turístico,567.6865,843.912
-2026-01-01,487,Transporte turístico,566.22975,880.27275
+2026-01-01,487,Transporte turístico,566.206,880.246
+2026-04-01,487,Transporte turístico,546.04725,856.36975
 1993-01-01,488,Servicios relacionados con el transporte,16072.84625,1856.63325
 1993-04-01,488,Servicios relacionados con el transporte,16882.67825,1925.27375
 1993-07-01,488,Servicios relacionados con el transporte,17920.46025,2022.409
@@ -18751,7 +18891,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,488,Servicios relacionados con el transporte,55447.7185,89051.89025
 2025-07-01,488,Servicios relacionados con el transporte,50952.94775,81715.59225
 2025-10-01,488,Servicios relacionados con el transporte,52708.403,83912.9885
-2026-01-01,488,Servicios relacionados con el transporte,45203.63725,71934.224
+2026-01-01,488,Servicios relacionados con el transporte,45091.08525,71696.678
+2026-04-01,488,Servicios relacionados con el transporte,47253.57275,79533.62875
 1993-01-01,491,Servicios postales,783.5325,180.65
 1993-04-01,491,Servicios postales,822.4215,196.37925
 1993-07-01,491,Servicios postales,829.96,191.689
@@ -18885,6 +19026,7 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-07-01,491,Servicios postales,1607.043,1591.80275
 2025-10-01,491,Servicios postales,1399.9935,1427.345
 2026-01-01,491,Servicios postales,1146.32225,1152.57425
+2026-04-01,491,Servicios postales,1030.358,1057.9325
 1993-01-01,492,Servicios de mensajería y paquetería,3987.67375,174.762
 1993-04-01,492,Servicios de mensajería y paquetería,4143.09775,177.585
 1993-07-01,492,Servicios de mensajería y paquetería,4292.13225,175.46275
@@ -19017,7 +19159,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,492,Servicios de mensajería y paquetería,7520.937,11634.04325
 2025-07-01,492,Servicios de mensajería y paquetería,8304.4815,12852.98025
 2025-10-01,492,Servicios de mensajería y paquetería,8325.994,12883.39475
-2026-01-01,492,Servicios de mensajería y paquetería,7246.8235,11573.52
+2026-01-01,492,Servicios de mensajería y paquetería,7246.8085,11573.503
+2026-04-01,492,Servicios de mensajería y paquetería,7764.7895,12518.80575
 1993-01-01,493,Servicios de almacenamiento,3122.8145,449.47
 1993-04-01,493,Servicios de almacenamiento,1600.88625,234.21475
 1993-07-01,493,Servicios de almacenamiento,3741.7045,547.31925
@@ -19150,7 +19293,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,493,Servicios de almacenamiento,10374.25875,14688.55875
 2025-07-01,493,Servicios de almacenamiento,10458.80225,14868.22075
 2025-10-01,493,Servicios de almacenamiento,10749.4295,15392.35475
-2026-01-01,493,Servicios de almacenamiento,11565.069,16674.67825
+2026-01-01,493,Servicios de almacenamiento,11564.70025,16674.26425
+2026-04-01,493,Servicios de almacenamiento,12001.17675,17267.995
 1993-01-01,51,Información en medios masivos,16950.158,5405.14475
 1993-04-01,51,Información en medios masivos,18143.66525,5804.00775
 1993-07-01,51,Información en medios masivos,20776.27425,6479.0435
@@ -19283,7 +19427,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,51,Información en medios masivos,122948.816,124800.752
 2025-07-01,51,Información en medios masivos,118020.02325,119248.6975
 2025-10-01,51,Información en medios masivos,121570.5105,121786.93925
-2026-01-01,51,Información en medios masivos,116535.29025,115658.57675
+2026-01-01,51,Información en medios masivos,116532.38175,115655.3325
+2026-04-01,51,Información en medios masivos,124180.2425,127334.61475
 1993-01-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",3416.49775,524.29475
 1993-04-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",3746.06075,604.771
 1993-07-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",5948.31925,1024.499
@@ -19416,7 +19561,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",2843.3275,3288.798
 2025-07-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",3485.49825,4051.28125
 2025-10-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",3352.87975,3891.29775
-2026-01-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",2553.84175,2983.3155
+2026-01-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",2553.732,2983.193
+2026-04-01,511,"Edición de periódicos, revistas, libros, software y otros materiales, y edición de estas publicaciones integrada con la impresión",2969.344,3476.2985
 1993-01-01,512,"Industria fílmica y del video, e industria del sonido",3018.97775,387.4125
 1993-04-01,512,"Industria fílmica y del video, e industria del sonido",3767.938,554.44225
 1993-07-01,512,"Industria fílmica y del video, e industria del sonido",2411.6845,381.498
@@ -19549,7 +19695,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,512,"Industria fílmica y del video, e industria del sonido",8155.137,11275.7995
 2025-07-01,512,"Industria fílmica y del video, e industria del sonido",6863.469,9620.4345
 2025-10-01,512,"Industria fílmica y del video, e industria del sonido",5443.093,7648.90875
-2026-01-01,512,"Industria fílmica y del video, e industria del sonido",4607.69775,6351.63625
+2026-01-01,512,"Industria fílmica y del video, e industria del sonido",4607.62125,6351.55025
+2026-04-01,512,"Industria fílmica y del video, e industria del sonido",7986.5875,11862.70025
 1993-01-01,515,Radio y televisión,5039.859,208.6405
 1993-04-01,515,Radio y televisión,5458.56125,283.2885
 1993-07-01,515,Radio y televisión,7124.498,394.85025
@@ -19682,7 +19829,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,515,Radio y televisión,14030.10125,18783.0115
 2025-07-01,515,Radio y televisión,13326.933,17733.56825
 2025-10-01,515,Radio y televisión,13616.472,18059.22625
-2026-01-01,515,Radio y televisión,9324.71775,12586.7585
+2026-01-01,515,Radio y televisión,9324.43725,12586.454
+2026-04-01,515,Radio y televisión,12093.059,16685.922
 1993-01-01,517,Telecomunicaciones,3615.15325,4131.79075
 1993-04-01,517,Telecomunicaciones,3560.08725,4221.2155
 1993-07-01,517,Telecomunicaciones,3659.19225,4524.632
@@ -19815,7 +19963,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,517,Telecomunicaciones,94948.59675,88185.9205
 2025-07-01,517,Telecomunicaciones,91384.62425,84568.8875
 2025-10-01,517,Telecomunicaciones,95969.29025,88674.4795
-2026-01-01,517,Telecomunicaciones,97182.21425,90562.724
+2026-01-01,517,Telecomunicaciones,97179.791,90560.0135
+2026-04-01,517,Telecomunicaciones,98010.9395,91895.56925
 1993-01-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",1438.4285,113.983
 1993-04-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",1138.9205,95.599
 1993-07-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",1120.75325,101.51425
@@ -19948,7 +20097,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",2648.09575,2919.79325
 2025-07-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",2615.7455,2906.39775
 2025-10-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",2808.8805,3104.039
-2026-01-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",2516.82675,2792.89625
+2026-01-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",2516.80875,2792.876
+2026-04-01,518,"Procesamiento electrónico de información, hospedaje y otros servicios relacionados",2786.26325,3049.08525
 1993-01-01,519,Otros servicios de información,421.24175,39.02325
 1993-04-01,519,Otros servicios de información,472.0975,44.6915
 1993-07-01,519,Otros servicios de información,511.827,52.05
@@ -20081,7 +20231,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,519,Otros servicios de información,323.55775,347.42925
 2025-07-01,519,Otros servicios de información,343.75325,368.12825
 2025-10-01,519,Otros servicios de información,379.895,408.988
-2026-01-01,519,Otros servicios de información,349.992,381.24625
+2026-01-01,519,Otros servicios de información,349.9915,381.24575
+2026-04-01,519,Otros servicios de información,334.04925,365.0395
 1993-01-01,52,Servicios financieros y de seguros,37131.1095,15499.26325
 1993-04-01,52,Servicios financieros y de seguros,42729.74875,16595.0805
 1993-07-01,52,Servicios financieros y de seguros,36701.98275,16070.14925
@@ -20214,7 +20365,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,52,Servicios financieros y de seguros,266753.198,396210.441
 2025-07-01,52,Servicios financieros y de seguros,259234.568,386207.6875
 2025-10-01,52,Servicios financieros y de seguros,253000.11575,379737.232
-2026-01-01,52,Servicios financieros y de seguros,261831.60225,401778.9305
+2026-01-01,52,Servicios financieros y de seguros,261834.5055,401807.87425
+2026-04-01,52,Servicios financieros y de seguros,268299.73925,414996.4505
 1993-01-01,521,Banca central,1170.65175,419.75775
 1993-04-01,521,Banca central,1171.148,426.77725
 1993-07-01,521,Banca central,1215.8205,448.648
@@ -20347,7 +20499,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,521,Banca central,14033.605,15993.8225
 2025-07-01,521,Banca central,14158.15,16243.4665
 2025-10-01,521,Banca central,14214.759,16484.30325
-2026-01-01,521,Banca central,14165.42625,16658.28
+2026-01-01,521,Banca central,14176.8075,16671.7205
+2026-04-01,521,Banca central,14219.146,16839.80925
 1993-01-01,522,Instituciones de intermediación crediticia y financiera no bursátil,21299.275,12602.68125
 1993-04-01,522,Instituciones de intermediación crediticia y financiera no bursátil,28196.49025,13889.41525
 1993-07-01,522,Instituciones de intermediación crediticia y financiera no bursátil,23020.49625,13472.903
@@ -20480,7 +20633,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,522,Instituciones de intermediación crediticia y financiera no bursátil,208616.37,323550.4865
 2025-07-01,522,Instituciones de intermediación crediticia y financiera no bursátil,199597.601,311235.10525
 2025-10-01,522,Instituciones de intermediación crediticia y financiera no bursátil,193567.85325,304281.0995
-2026-01-01,522,Instituciones de intermediación crediticia y financiera no bursátil,198835.21075,320270.1995
+2026-01-01,522,Instituciones de intermediación crediticia y financiera no bursátil,198854.19075,320302.294
+2026-04-01,522,Instituciones de intermediación crediticia y financiera no bursátil,207729.5075,336732.611
 1993-01-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",4537.156,760.674
 1993-04-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",3851.648,637.2955
 1993-07-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",3623.3945,597.99975
@@ -20613,7 +20767,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",7062.302,8566.24075
 2025-07-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",7288.09125,8911.958
 2025-10-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",5654.45975,6794.2315
-2026-01-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",7502.03775,9330.32925
+2026-01-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",7476.6645,9316.08775
+2026-04-01,523,"Actividades bursátiles, cambiarias y de inversión financiera",6794.1045,8540.47575
 1993-01-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",10124.02675,1716.15025
 1993-04-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",9510.4625,1641.5925
 1993-07-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",8842.2715,1550.5985
@@ -20746,7 +20901,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",37040.921,48099.89125
 2025-07-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",38190.72575,49817.15775
 2025-10-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",39563.04375,52177.59775
-2026-01-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",41328.9275,55520.12175
+2026-01-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",41326.84275,55517.772
+2026-04-01,524,"Compañías de seguros, fianzas, y administración de fondos para el retiro",39556.98125,52883.5545
 1993-01-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,259666.86225,44012.2485
 1993-04-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,274202.2655,47355.58025
 1993-07-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,267174.8975,47113.9135
@@ -20879,7 +21035,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,600106.93075,740140.45975
 2025-07-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,610683.065,757014.391
 2025-10-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,617612.7095,770555.262
-2026-01-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,610003.7755,767995.14375
+2026-01-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,610164.6985,768173.46975
+2026-04-01,53,Servicios inmobiliarios y de alquiler de bienes muebles e intangibles,603325.77375,766953.56725
 1993-01-01,531,Servicios inmobiliarios,253574.61175,43310.7955
 1993-04-01,531,Servicios inmobiliarios,269598.84325,46782.265
 1993-07-01,531,Servicios inmobiliarios,259796.44425,46246.51325
@@ -21012,7 +21169,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,531,Servicios inmobiliarios,584357.62275,723030.62925
 2025-07-01,531,Servicios inmobiliarios,586447.8425,730993.90425
 2025-10-01,531,Servicios inmobiliarios,594392.3885,745268.3845
-2026-01-01,531,Servicios inmobiliarios,588171.302,743918.494
+2026-01-01,531,Servicios inmobiliarios,588205.151,743961.6695
+2026-04-01,531,Servicios inmobiliarios,586674.1965,748535.29075
 1993-01-01,532,Servicios de alquiler de bienes muebles,4763.94425,516.6075
 1993-04-01,532,Servicios de alquiler de bienes muebles,2612.11675,294.156
 1993-07-01,532,Servicios de alquiler de bienes muebles,5789.023,639.0575
@@ -21145,7 +21303,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,532,Servicios de alquiler de bienes muebles,6859.59375,7851.26925
 2025-07-01,532,Servicios de alquiler de bienes muebles,6568.21675,7494.717
 2025-10-01,532,Servicios de alquiler de bienes muebles,6813.27875,7978.7675
-2026-01-01,532,Servicios de alquiler de bienes muebles,6970.979,8268.28475
+2026-01-01,532,Servicios de alquiler de bienes muebles,6970.7255,8267.9955
+2026-04-01,532,Servicios de alquiler de bienes muebles,6677.43675,7712.9265
 1993-01-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",1328.30625,184.8455
 1993-04-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",1991.3055,279.15925
 1993-07-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",1589.43025,228.34275
@@ -21278,7 +21437,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",8889.71425,9258.56125
 2025-07-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",17667.00575,18525.76975
 2025-10-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",16407.04225,17308.11
-2026-01-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",14861.4945,15808.365
+2026-01-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",14988.822,15943.80475
+2026-04-01,533,"Servicios de alquiler de marcas registradas, patentes y franquicias",9974.1405,10705.35
 1993-01-01,54,"Servicios profesionales, científicos y técnicos",60363.5695,4473.54675
 1993-04-01,54,"Servicios profesionales, científicos y técnicos",69387.67525,5244.478
 1993-07-01,54,"Servicios profesionales, científicos y técnicos",62617.36,5192.205
@@ -21411,7 +21571,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,54,"Servicios profesionales, científicos y técnicos",154490.33725,198966.8045
 2025-07-01,54,"Servicios profesionales, científicos y técnicos",156247.189,202077.82525
 2025-10-01,54,"Servicios profesionales, científicos y técnicos",176522.6705,229188.89875
-2026-01-01,54,"Servicios profesionales, científicos y técnicos",145579.84275,191845.2915
+2026-01-01,54,"Servicios profesionales, científicos y técnicos",145593.73775,191862.339
+2026-04-01,54,"Servicios profesionales, científicos y técnicos",154816.9385,207001.74425
 1993-01-01,55,Corporativos,15255.48275,1460.99
 1993-04-01,55,Corporativos,15867.844,1602.754
 1993-07-01,55,Corporativos,10923.44725,1223.358
@@ -21544,7 +21705,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,55,Corporativos,42379.14225,55381.60575
 2025-07-01,55,Corporativos,41757.30975,54937.82125
 2025-10-01,55,Corporativos,40024.8455,53233.731
-2026-01-01,55,Corporativos,39643.538,53453.96175
+2026-01-01,55,Corporativos,38990.70975,52569.196
+2026-04-01,55,Corporativos,42055.9955,57112.985
 1993-01-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",108939.30175,12158.43425
 1993-04-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",114301.34175,13171.9735
 1993-07-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",116212.4535,13894.9405
@@ -21677,7 +21839,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",64024.957,80612.5305
 2025-07-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",63092.789,79704.639
 2025-10-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",64882.899,82904.441
-2026-01-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",56862.64925,73579.40975
+2026-01-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",56859.5845,73575.97125
+2026-04-01,56,"Servicios de apoyo a los negocios y manejo de residuos, y servicios de remediación",64988.692,85294.8255
 1993-01-01,561,Servicios de apoyo a los negocios,106528.79225,11942.7395
 1993-04-01,561,Servicios de apoyo a los negocios,112048.86175,12962.49575
 1993-07-01,561,Servicios de apoyo a los negocios,113225.15275,13601.33025
@@ -21810,7 +21973,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,561,Servicios de apoyo a los negocios,57429.6445,72898.6465
 2025-07-01,561,Servicios de apoyo a los negocios,56886.14075,72423.6015
 2025-10-01,561,Servicios de apoyo a los negocios,58324.832,75133.385
-2026-01-01,561,Servicios de apoyo a los negocios,50464.649,65904.78525
+2026-01-01,561,Servicios de apoyo a los negocios,50461.7335,65901.51425
+2026-04-01,561,Servicios de apoyo a los negocios,58195.80225,77092.88325
 1993-01-01,562,Manejo de residuos y servicios de remediación,2410.5095,215.69475
 1993-04-01,562,Manejo de residuos y servicios de remediación,2252.48,209.47775
 1993-07-01,562,Manejo de residuos y servicios de remediación,2987.30075,293.61025
@@ -21943,7 +22107,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,562,Manejo de residuos y servicios de remediación,6595.3125,7713.884
 2025-07-01,562,Manejo de residuos y servicios de remediación,6206.64825,7281.0375
 2025-10-01,562,Manejo de residuos y servicios de remediación,6558.067,7771.056
-2026-01-01,562,Manejo de residuos y servicios de remediación,6398.00025,7674.6245
+2026-01-01,562,Manejo de residuos y servicios de remediación,6397.851,7674.457
+2026-04-01,562,Manejo de residuos y servicios de remediación,6792.88975,8201.94225
 1993-01-01,61,Servicios educativos,158358.155,11716.44875
 1993-04-01,61,Servicios educativos,169567.008,13029.835
 1993-07-01,61,Servicios educativos,152104.38025,12512.08875
@@ -22076,7 +22241,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,61,Servicios educativos,223080.0875,311543.07675
 2025-07-01,61,Servicios educativos,222990.22575,318067.4775
 2025-10-01,61,Servicios educativos,226799.41775,334101.027
-2026-01-01,61,Servicios educativos,219270.56775,325537.4925
+2026-01-01,61,Servicios educativos,219269.433,325536.21525
+2026-04-01,61,Servicios educativos,224162.219,332801.46625
 1993-01-01,62,Servicios de salud y de asistencia social,80364.28425,7154.59925
 1993-04-01,62,Servicios de salud y de asistencia social,83450.85075,7344.7275
 1993-07-01,62,Servicios de salud y de asistencia social,83974.2785,7493.81875
@@ -22209,7 +22375,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,62,Servicios de salud y de asistencia social,154356.48475,231507.85275
 2025-07-01,62,Servicios de salud y de asistencia social,156749.9565,235626.577
 2025-10-01,62,Servicios de salud y de asistencia social,150849.88525,228113.95825
-2026-01-01,62,Servicios de salud y de asistencia social,152904.46575,236116.46125
+2026-01-01,62,Servicios de salud y de asistencia social,152875.82225,236072.89175
+2026-04-01,62,Servicios de salud y de asistencia social,158165.26425,249143.2105
 1993-01-01,621,Servicios médicos de consulta externa y servicios relacionados,37999.519,2968.89
 1993-04-01,621,Servicios médicos de consulta externa y servicios relacionados,39571.6945,3080.91725
 1993-07-01,621,Servicios médicos de consulta externa y servicios relacionados,40381.27825,3209.8745
@@ -22342,7 +22509,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,621,Servicios médicos de consulta externa y servicios relacionados,68541.00675,99175.41875
 2025-07-01,621,Servicios médicos de consulta externa y servicios relacionados,72317.04875,104797.22025
 2025-10-01,621,Servicios médicos de consulta externa y servicios relacionados,68173.27775,99540.7775
-2026-01-01,621,Servicios médicos de consulta externa y servicios relacionados,68938.8345,102382.1315
+2026-01-01,621,Servicios médicos de consulta externa y servicios relacionados,68927.89825,102365.84475
+2026-04-01,621,Servicios médicos de consulta externa y servicios relacionados,70007.58575,105797.9855
 1993-01-01,622,Hospitales,37576.871,3770.19375
 1993-04-01,622,Hospitales,39106.3175,3846.14775
 1993-07-01,622,Hospitales,38811.30375,3837.86625
@@ -22475,7 +22643,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,622,Hospitales,81647.6555,126367.3645
 2025-07-01,622,Hospitales,80439.05075,125015.501
 2025-10-01,622,Hospitales,78364.03025,122070.089
-2026-01-01,622,Hospitales,79390.32475,126793.29075
+2026-01-01,622,Hospitales,79372.62775,126766.0195
+2026-04-01,622,Hospitales,83962.1705,136928.5785
 1993-01-01,623,Residencias de asistencia social y para el cuidado de la salud,302.44575,39.63325
 1993-04-01,623,Residencias de asistencia social y para el cuidado de la salud,283.01925,36.74425
 1993-07-01,623,Residencias de asistencia social y para el cuidado de la salud,326.642,43.319
@@ -22609,6 +22778,7 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-07-01,623,Residencias de asistencia social y para el cuidado de la salud,416.4835,573.55825
 2025-10-01,623,Residencias de asistencia social y para el cuidado de la salud,471.13275,651.73075
 2026-01-01,623,Residencias de asistencia social y para el cuidado de la salud,447.71075,633.9605
+2026-04-01,623,Residencias de asistencia social y para el cuidado de la salud,405.017,584.41475
 1993-01-01,624,Otros servicios de asistencia social,4485.4485,375.88225
 1993-04-01,624,Otros servicios de asistencia social,4489.8195,380.91825
 1993-07-01,624,Otros servicios de asistencia social,4455.0545,402.759
@@ -22741,7 +22911,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,624,Otros servicios de asistencia social,3768.19675,5416.7845
 2025-07-01,624,Otros servicios de asistencia social,3577.3735,5240.2975
 2025-10-01,624,Otros servicios de asistencia social,3841.4445,5851.361
-2026-01-01,624,Otros servicios de asistencia social,4127.59575,6307.0785
+2026-01-01,624,Otros servicios de asistencia social,4127.5855,6307.067
+2026-04-01,624,Otros servicios de asistencia social,3790.491,5832.23175
 1993-01-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",26658.041,2982.34425
 1993-04-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",24703.6725,3024.77075
 1993-07-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",22309.276,2828.69075
@@ -22874,7 +23045,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",32160.50775,42627.69925
 2025-07-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",37188.48325,49964.22275
 2025-10-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",46963.758,64977.96525
-2026-01-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",27630.579,39134.30625
+2026-01-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",27630.45875,39134.17075
+2026-04-01,71,"Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos",33346.20175,45491.7545
 1993-01-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",8200.46775,1027.092
 1993-04-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",6311.876,901.90725
 1993-07-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",4930.22125,743.21625
@@ -23007,7 +23179,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",14042.605,20338.878
 2025-07-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",18595.03625,27282.8745
 2025-10-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",27308.7815,41058.7205
-2026-01-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",13979.19425,21070.53425
+2026-01-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",13979.18025,21070.5185
+2026-04-01,711,"Servicios artísticos, culturales y deportivos, y otros servicios relacionados",15551.06175,23424.41
 1993-01-01,712,"Museos, sitios históricos, zoológicos y similares",2356.22725,184.00375
 1993-04-01,712,"Museos, sitios históricos, zoológicos y similares",2508.95275,221.78325
 1993-07-01,712,"Museos, sitios históricos, zoológicos y similares",2051.27375,191.90875
@@ -23140,7 +23313,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,712,"Museos, sitios históricos, zoológicos y similares",2157.655,2884.78975
 2025-07-01,712,"Museos, sitios históricos, zoológicos y similares",2126.063,2824.26875
 2025-10-01,712,"Museos, sitios históricos, zoológicos y similares",2343.386,3118.853
-2026-01-01,712,"Museos, sitios históricos, zoológicos y similares",2341.18575,3157.686
+2026-01-01,712,"Museos, sitios históricos, zoológicos y similares",2341.17325,3157.67175
+2026-04-01,712,"Museos, sitios históricos, zoológicos y similares",2153.246,2912.207
 1993-01-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,16101.346,1771.2485
 1993-04-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,15882.84375,1901.08025
 1993-07-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,15327.781,1893.56575
@@ -23273,7 +23447,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,15960.24775,19404.0315
 2025-07-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,16467.384,19857.0795
 2025-10-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,17311.5905,20800.39175
-2026-01-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,11310.199,14906.086
+2026-01-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,11310.10525,14905.9805
+2026-04-01,713,Servicios de entretenimiento en instalaciones recreativas y otros servicios recreativos,15641.894,19155.1375
 1993-01-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,117047.08075,13430.372
 1993-04-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,133885.67175,15703.992
 1993-07-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,137077.34825,16282.00375
@@ -23406,7 +23581,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,139601.27375,217276.3295
 2025-07-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,135114.8345,210773.15975
 2025-10-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,140759.883,221534.50575
-2026-01-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,135379.98275,219834.623
+2026-01-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,135375.38975,219829.47825
+2026-04-01,72,Servicios de alojamiento temporal y de preparación de alimentos y bebidas,135965.11125,221075.4995
 1993-01-01,721,Servicios de alojamiento temporal,31824.75925,3525.485
 1993-04-01,721,Servicios de alojamiento temporal,27025.992,3007.89375
 1993-07-01,721,Servicios de alojamiento temporal,27583.36125,3105.38625
@@ -23539,7 +23715,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,721,Servicios de alojamiento temporal,67270.23225,101921.82925
 2025-07-01,721,Servicios de alojamiento temporal,67967.741,101799.837
 2025-10-01,721,Servicios de alojamiento temporal,72231.26,108832.89775
-2026-01-01,721,Servicios de alojamiento temporal,68942.78575,108116.374
+2026-01-01,721,Servicios de alojamiento temporal,68938.97875,108112.1125
+2026-04-01,721,Servicios de alojamiento temporal,67524.41,104850.36575
 1993-01-01,722,Servicios de preparación de alimentos y bebidas,85222.3215,9904.887
 1993-04-01,722,Servicios de preparación de alimentos y bebidas,106859.67975,12696.09825
 1993-07-01,722,Servicios de preparación de alimentos y bebidas,109493.987,13176.6175
@@ -23672,7 +23849,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,722,Servicios de preparación de alimentos y bebidas,72331.0415,115354.50025
 2025-07-01,722,Servicios de preparación de alimentos y bebidas,67147.0935,108973.32275
 2025-10-01,722,Servicios de preparación de alimentos y bebidas,68528.623,112701.608
-2026-01-01,722,Servicios de preparación de alimentos y bebidas,66437.197,111718.249
+2026-01-01,722,Servicios de preparación de alimentos y bebidas,66436.411,111717.36575
+2026-04-01,722,Servicios de preparación de alimentos y bebidas,68440.70125,116225.13375
 1993-01-01,81,Otros servicios excepto actividades gubernamentales,75754.50275,11811.392
 1993-04-01,81,Otros servicios excepto actividades gubernamentales,74152.0985,12095.8915
 1993-07-01,81,Otros servicios excepto actividades gubernamentales,70009.20325,11620.10725
@@ -23805,7 +23983,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,81,Otros servicios excepto actividades gubernamentales,105269.90775,174942.755
 2025-07-01,81,Otros servicios excepto actividades gubernamentales,111481.046,185009.39575
 2025-10-01,81,Otros servicios excepto actividades gubernamentales,112367.31025,187973.0625
-2026-01-01,81,Otros servicios excepto actividades gubernamentales,108522.87625,186661.6
+2026-01-01,81,Otros servicios excepto actividades gubernamentales,108522.5605,186661.24725
+2026-04-01,81,Otros servicios excepto actividades gubernamentales,107133.262,187955.57925
 1993-01-01,811,Servicios de reparación y mantenimiento,20732.14775,2854.9925
 1993-04-01,811,Servicios de reparación y mantenimiento,18397.7155,2626.16575
 1993-07-01,811,Servicios de reparación y mantenimiento,15972.90075,2381.4035
@@ -23938,7 +24117,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,811,Servicios de reparación y mantenimiento,27682.14825,38255.0345
 2025-07-01,811,Servicios de reparación y mantenimiento,29596.8925,41121.6675
 2025-10-01,811,Servicios de reparación y mantenimiento,33179.05575,46202.33425
-2026-01-01,811,Servicios de reparación y mantenimiento,26981.79175,39036.44075
+2026-01-01,811,Servicios de reparación y mantenimiento,26981.6455,39036.2785
+2026-04-01,811,Servicios de reparación y mantenimiento,28570.26125,41513.42475
 1993-01-01,812,Servicios personales,28204.0615,4748.16125
 1993-04-01,812,Servicios personales,29136.97025,5157.76075
 1993-07-01,812,Servicios personales,27256.084,4783.53375
@@ -24071,7 +24251,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,812,Servicios personales,40004.794,81187.36575
 2025-07-01,812,Servicios personales,44247.8985,87965.6315
 2025-10-01,812,Servicios personales,41345.2855,85018.289
-2026-01-01,812,Servicios personales,42317.54725,87819.212
+2026-01-01,812,Servicios personales,42317.465,87819.11975
+2026-04-01,812,Servicios personales,40301.81125,86972.35075
 1993-01-01,813,Asociaciones y organizaciones,12318.76525,1824.98825
 1993-04-01,813,Asociaciones y organizaciones,12239.39275,1832.57075
 1993-07-01,813,Asociaciones y organizaciones,12694.8345,1975.24525
@@ -24204,7 +24385,8 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,813,Asociaciones y organizaciones,10679.44725,13993.4595
 2025-07-01,813,Asociaciones y organizaciones,10938.08325,14417.28475
 2025-10-01,813,Asociaciones y organizaciones,11125.946,14853.498
-2026-01-01,813,Asociaciones y organizaciones,12709.7815,17172.45125
+2026-01-01,813,Asociaciones y organizaciones,12709.69425,17172.353
+2026-04-01,813,Asociaciones y organizaciones,10651.63475,14507.26775
 1993-01-01,814,Hogares con empleados domésticos,14499.52825,2383.25
 1993-04-01,814,Hogares con empleados domésticos,14378.02,2479.39425
 1993-07-01,814,Hogares con empleados domésticos,14085.384,2479.92475
@@ -24338,6 +24520,7 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-07-01,814,Hogares con empleados domésticos,26698.17175,41504.812
 2025-10-01,814,Hogares con empleados domésticos,26717.023,41898.94125
 2026-01-01,814,Hogares con empleados domésticos,26513.75575,42633.496
+2026-04-01,814,Hogares con empleados domésticos,27609.55475,44962.536
 1993-01-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",172327.236,11714.48525
 1993-04-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",164092.574,11401.8895
 1993-07-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",171646.708,12332.3375
@@ -24470,4 +24653,5 @@ PERIODO,CLAVE_INDUSTRIA,INDUSTRIA,VALOR_CONSTANTE,VALOR_CORRIENTE
 2025-04-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",209760.659,303003.733
 2025-07-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",208458.62925,304097.72
 2025-10-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",221551.48625,327544.09875
-2026-01-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",217164.39525,325302.43425
+2026-01-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",212070.6815,317055.82925
+2026-04-01,93,"Actividades legislativas, gubernamentales, de impartición de justicia y de organismos internacionales y extraterritoriales",218763.7875,330024.14025

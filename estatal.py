@@ -9,7 +9,7 @@ from plotly.subplots import make_subplots
 
 
 # Mes y año en que se recopilaron los datos.
-FECHA_FUENTE = "julio 2026"
+FECHA_FUENTE = "diciembre 2026"
 
 
 # Definimos los colores que usaremos para las visualizaciones.
@@ -343,42 +343,53 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
     # Extraemos el nombre de la industria.
     nombre_industria = df["INDUSTRIA"].unique()[0].lower()
 
-    # Convertimos las cifras de millones a billones de pesos.
-    df["VALOR_CONSTANTE"] /= 1000000
-
     # Transformamos el DataFrame para que el ídnice sean las entidades y las columnas los años.
     df = df.pivot_table(index="ENTIDAD", columns="PERIODO", values="VALOR_CONSTANTE")
 
+    # Preparamos las etiquetas para los montos.
+    df["texto1"] = df[primer_año].apply(
+        lambda x: f"{x / 1000000:,.2f}B" if x >= 1000000 else f"{x / 1000:,.0f}k"
+    )
+    df["texto2"] = df[segundo_año].apply(
+        lambda x: f"{x / 1000000:,.2f}B" if x >= 1000000 else f"{x / 1000:,.0f}k"
+    )
+
     # Resaltamos la etiqueta para el valor naiconal.
-    df.index = df.index.map(lambda x: "<b>Nacional</b>" if x == "Nacional" else x)
+    df.index = df.index.replace({"Nacional": "<b>Nacional</b>"})
 
     # Calculamos el cambio porcentual.
-    df["cambio"] = (df[segundo_año] - df[primer_año]) / df[primer_año] * 100
+    df["cambio"] = (df[segundo_año] - df[primer_año]) / df[primer_año]
+
+    # Transformamos el cambio mediante logaritmo con signo para mantneer simetría en la magnitnud.
+    df["log"] = np.sign(df["cambio"]) * np.log1p(df["cambio"].abs())
 
     # Preparamos el texto para cada barra.
-    # Si el cambio porcentual es mayor al 100% usaremos solo un punto decimal.
+    # Si el cambio porcentual supera el 100 no mostramos decimales.
+    df["cambio_texto"] = df["cambio"].apply(
+        lambda x: f"{x * 100:,.0f}%" if abs(x) > 1 else f"{x * 100:,.1f}%"
+    )
+
     df["texto"] = df.apply(
-        lambda x: (
-            f" <b>{x['cambio']:,.0f}%</b> ({x[primer_año]:,.2f} → {x[segundo_año]:,.2f}) "
-            if abs(x["cambio"]) >= 100
-            else f" <b>{x['cambio']:,.1f}%</b> ({x[primer_año]:,.2f} → {x[segundo_año]:,.2f}) "
-        ),
+        lambda x: f" {x['cambio_texto']} ({x['texto1']} → {x['texto2']}) ",
         axis=1,
     )
 
     # Ordenamos de mayor a menor basado en el cambio porcentual.
-    df.sort_values("cambio", ascending=False, inplace=True)
-
-    # Ordenamos de mayor a menor basado en el cambio porcentual.
-    df.sort_values("cambio", inplace=True)
+    df = df.sort_values("cambio")
 
     # Calculamos el valor máximo para ajustar el rango del eje horizontal.
-    valor_max = df["cambio"].abs().max()
-    valor_max = ((valor_max // 2) + 1) * 2
+    valor_max = np.log1p(df["cambio"].abs().max() * 1.05)
 
     # Determinamos la posición de los textos para cada barra.
-    df["ratio"] = df["cambio"].abs() / valor_max
+    df["ratio"] = df["log"].abs() / valor_max
     df["texto_pos"] = df["ratio"].apply(lambda x: "inside" if x >= 0.7 else "outside")
+
+    # Creamos el rango del eje horizontal.
+    # Usaremos 15 pasos pero solo mostraremos 13.
+    # Esto es para evitar saturar ambos extremos del rango.
+    ticks = np.linspace(-valor_max, valor_max, 15)[1:-1]
+    etiquetas = np.sign(ticks) * np.expm1(np.abs(ticks)) * 100
+    etiquetas = [f"{item:,.1f}%" if item != 0 else "0%" for item in etiquetas]
 
     if clave_industria == "PIB":
         titulo = f"Comparación internaual del <b>Producto Interno Bruto</b> de México ({primer_año} vs. {segundo_año})"
@@ -390,23 +401,24 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
     fig.add_trace(
         go.Bar(
             y=df.index,
-            x=df["cambio"],
+            x=df["log"],
             text=df["texto"],
             textposition=df["texto_pos"],
             textfont_color="#FFFFFF",
             orientation="h",
-            marker_color=df["cambio"],
+            marker_color=df["log"],
             marker_colorscale="geyser_r",
             marker_cmid=0,
             marker_line_width=0,
             textfont_size=30,
-            textfont_family="Oswald",
+            textfont_family="Barlow",
         )
     )
 
     fig.update_xaxes(
-        range=[valor_max * -1, valor_max],
-        ticksuffix="%",
+        range=[-valor_max, valor_max],
+        tickvals=ticks,
+        ticktext=etiquetas,
         ticks="outside",
         ticklen=10,
         zeroline=False,
@@ -433,7 +445,7 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
     fig.update_layout(
         showlegend=False,
         width=1920,
-        height=1920,
+        height=2400,
         font_family="Inter",
         font_color="#FFFFFF",
         font_size=24,
@@ -450,7 +462,7 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
         annotations=[
             dict(
                 x=0.99,
-                y=0.0,
+                y=0,
                 xref="paper",
                 yref="paper",
                 xanchor="right",
@@ -460,11 +472,11 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
                 bordercolor="#FFFFFF",
                 borderwidth=1.5,
                 borderpad=7,
-                text="<b>Nota:</b><br>Cifras expresadas en billones de pesos<br>a precios constantes de 2018.",
+                text="<b>Nota:</b><br>Cifras expresadas en millones de pesos<br>a precios constantes de 2018.",
             ),
             dict(
                 x=0.01,
-                y=-0.06,
+                y=-00.045,
                 xref="paper",
                 yref="paper",
                 xanchor="left",
@@ -473,7 +485,7 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
             ),
             dict(
                 x=0.58,
-                y=-0.06,
+                y=-0.045,
                 xref="paper",
                 yref="paper",
                 xanchor="center",
@@ -482,7 +494,7 @@ def comparacion_interanual(clave_industria, primer_año, segundo_año):
             ),
             dict(
                 x=1.0,
-                y=-0.06,
+                y=-0.045,
                 xref="paper",
                 yref="paper",
                 xanchor="right",
@@ -528,7 +540,7 @@ def composicion_vab(año):
 
     # Ordenamos por proporción de actividades terciarias.
     # Estas son las más representativas.
-    df.sort_values("Actividades terciarias", inplace=True)
+    df = df.sort_values("Actividades terciarias")
 
     # Resaltamos la etiqueta para los valores a nivel nacional.
     df.index = df.index.map(lambda x: "<b>Nacional</b>" if x == "Nacional" else x)
@@ -646,6 +658,156 @@ def composicion_vab(año):
     )
 
     fig.write_image(f"./vab_estatal_{año}.png")
+
+
+def vab_historico(entidad):
+    """
+    Genera una gráfica de barras normalizadas mostrando la evolución
+    de la composicoón del VAB para la entidad especificada.
+    
+
+    Parameters
+    ----------
+    entidad : str
+        El nombre de la entidad federativa como aparece en el dataset.
+
+    """
+
+    # Cargamos el dataset del PIB estatal.
+    df = pd.read_csv("./pib_estatal.csv")
+
+    # Filtramos por la entidad especificada.
+    df = df[df["ENTIDAD"] == entidad]
+
+    # Seleccionamos las actividades primarias (1), secundarias (2) y terciarias (4).
+    df = df[df["CLAVE_INDUSTRIA"].isin(["1", "2", "4"])]
+
+    # Transformamos el DataFrame para que el índice sean los años y las actividades las columnas.
+    df = df.pivot_table(index="PERIODO", columns="INDUSTRIA", values="VALOR_CONSTANTE")
+
+    # Creamos una columna para el total por año.
+    df["total"] = df.sum(axis=1)
+
+    # Calculamos la proporción de cada actividad.
+    for col in df.columns[:-1]:
+        df[col] = df[col] / df["total"] * 100
+
+    # Solo mostraremos los 20 años más recientes.
+    df = df.tail(20)
+
+    fig = go.Figure()
+
+    # Vamos a crear una gráfica de barras horizontal
+    # para cada tipo de actividad económica.
+    for col in df.columns[:-1]:
+        fig.add_trace(
+            go.Bar(
+                x=df.index,
+                y=df[col],
+                text=df[col],
+                texttemplate="%{text:,.1f}%",
+                name=col,
+                textposition="inside",
+                insidetextanchor="middle",
+                marker_line_width=0,
+                textfont_family="Oswald",
+                textfont_size=24,
+                textfont_color="#FFFFFF",
+            )
+        )
+
+    fig.update_xaxes(
+        range=[df.index.min() - 0.6, df.index.max() + 0.6],
+        ticks="outside",
+        ticklen=10,
+        zeroline=False,
+        tickcolor="#EEEEEE",
+        linecolor="#EEEEEE",
+        linewidth=2,
+        showgrid=True,
+        gridwidth=0.5,
+        showline=True,
+        mirror=True,
+        nticks=len(df) + 1,
+    )
+
+    fig.update_yaxes(
+        range=[0, 100],
+        ticksuffix="%",
+        title="Proporción dentro del VAB estatal",
+        ticks="outside",
+        separatethousands=True,
+        ticklen=10,
+        title_standoff=15,
+        tickcolor="#EEEEEE",
+        linecolor="#EEEEEE",
+        linewidth=2,
+        showgrid=True,
+        gridwidth=0.5,
+        showline=True,
+        nticks=15,
+        mirror=True,
+    )
+
+    fig.update_layout(
+        colorway=["#827717", "#1565c0", "#ab47bc"],
+        barmode="stack",
+        legend_traceorder="normal",
+        legend_itemsizing="constant",
+        legend_orientation="h",
+        showlegend=True,
+        legend_x=0.5,
+        legend_y=1.06,
+        legend_xanchor="center",
+        legend_yanchor="top",
+        width=1920,
+        height=1080,
+        font_family="Inter",
+        font_color="#FFFFFF",
+        font_size=24,
+        title_text=f"Evolución de la composición del VAB de <b>{entidad.replace('Nacional', 'México')}</b> ({df.index.min()}-{df.index.max()})",
+        title_x=0.5,
+        title_y=0.965,
+        margin_t=120,
+        margin_l=140,
+        margin_r=40,
+        margin_b=120,
+        title_font_size=36,
+        plot_bgcolor=PLOT_COLOR,
+        paper_bgcolor=PAPER_COLOR,
+        annotations=[
+            dict(
+                x=0.01,
+                y=-0.11,
+                xref="paper",
+                yref="paper",
+                xanchor="left",
+                yanchor="top",
+                text=f"Fuente: INEGI ({FECHA_FUENTE})",
+            ),
+            dict(
+                x=0.5,
+                y=-0.11,
+                xref="paper",
+                yref="paper",
+                xanchor="center",
+                yanchor="top",
+                text="Año",
+            ),
+            dict(
+                x=1.01,
+                y=-0.11,
+                xref="paper",
+                yref="paper",
+                xanchor="right",
+                yanchor="top",
+                text="🧁 @lapanquecita",
+            ),
+        ],
+    )
+
+    # Nombramos la imagen con el nombre de la entidad.
+    fig.write_image(f"./vab_{entidad}.png")
 
 
 def crecimiento_anual(entidad, clave_industria):
@@ -1178,11 +1340,13 @@ def participacion_estatal(clave_industria, entidad):
 
 
 if __name__ == "__main__":
-    mapa_per_capita(2024, "PIB")
-    mapa_per_capita(2024, "1")
+    mapa_per_capita(2025, "PIB")
+    mapa_per_capita(2025, "1")
 
-    comparacion_interanual("PIB", 2023, 2024)
-    composicion_vab(2024)
+    comparacion_interanual("PIB", 2024, 2025)
+
+    composicion_vab(2025)
+    vab_historico("Michoacán")
 
     evolucion_anual_entidad("PIB", "Campeche")
 

@@ -10,7 +10,7 @@ import plotly.graph_objects as go
 
 
 # La fecha de actualización más reciente.
-FECHA_FUENTE = "agosto 2026"
+FECHA_FUENTE = "noviembre 2026"
 
 # Definimos los colores que usaremos para las visualizaciones.
 PLOT_COLOR = "#1C1F1A"

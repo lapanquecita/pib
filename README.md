@@ -67,11 +67,11 @@ A diferencia del PIB por industria a nivel nacional, esta base de datos cuenta c
 
 Esta función genera un mapa de México que permite comparar el PIB per cápita entre las distintas entidades federativas. Puede utilizarse tanto para el PIB total como para una industria específica, permitiendo analizar las diferencias en la producción económica por habitante entre los estados. Para el cálculo se utilizan las estimaciones de población a mitad de año publicadas por el Consejo Nacional de Población (CONAPO).
 
-![MAPA PIB](./imgs/mapa_PIB_2024.png)
+![MAPA PIB](./imgs/mapa_PIB_2025.png)
 
 Es importante señalar que un PIB per cápita más alto no significa necesariamente que los habitantes de una entidad sean más ricos o tengan un mayor nivel de bienestar. El indicador refleja el valor de los bienes y servicios producidos por habitante, por lo que una entidad puede presentar un PIB per cápita elevado debido a que las actividades económicas que concentra generan un mayor valor económico.
 
-![Mapa Primarias](./imgs/mapa_1_2024.png)
+![Mapa Primarias](./imgs/mapa_1_2025.png)
 
 ### Composición VAB
 
@@ -79,13 +79,21 @@ Esta función genera una gráfica de barras normalizada que muestra la composici
 
 La visualización permite comparar la estructura productiva de los estados independientemente del tamaño de su economía.
 
-![Composición VAB](./imgs/vab_estatal_2024.png)
+![Composición VAB](./imgs/vab_estatal_2025.png)
+
+### Evolución de la composición del VAB
+
+Esta función genera una gráfica de barras apiladas que muestra la evolución de la composición del Valor Agregado Bruto (VAB) de una entidad federativa a lo largo del tiempo. La información se agrupa en tres grandes categorías: actividades primarias, secundarias y terciarias.
+
+La visualización permite analizar cómo ha cambiado la estructura productiva de un estado a lo largo de los años, identificando la evolución de la participación de cada sector económico.
+
+![Evolución VAB](./imgs/vab_Michoacán.png)
 
 ### Comparación interanual
 
 Esta función genera una gráfica de barras que permite comparar el valor del PIB entre las distintas entidades federativas para dos años seleccionados. También puede utilizarse para comparar una industria específica. La visualización muestra tanto los valores absolutos como el cambio porcentual entre ambos años, facilitando el análisis de la evolución de cada entidad.
 
-![Comparación internual](./imgs/interanual_PIB_2023_2024.png)
+![Comparación internual](./imgs/interanual_PIB_2024_2025.png)
 
 ### Evolución anual por estado
 
